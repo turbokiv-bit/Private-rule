@@ -1,4 +1,20 @@
 payload:
+    - +.advertising.apple.com
+    - +.api-adservices.apple.com
+    - +.iadsdk.apple.com
+    - +.iad.apple.com
+    - +.qwapi.com
+    - sentry.hetzner.company
+    - ads-img.mozilla.org
+    - ads.mozilla.org
+    - +.analytics.facebook.com
+    - +.facebookads.com
+    - +.pixel.facebook.com
+    - +.graph.instagram.com
+    - +.graph-fallback.instagram.com
+    - +.ads.yahoo.com
+    - +.gemini.yahoo.com
+    - +.ysm.yahoo.com
     - api-eu.carrotquest.app
     - api-eu.carrotquest.io
     - api-ru.carrotquest.app
@@ -10,33 +26,12 @@ payload:
     - api.carrottrack.app
     - api.dashly.app
     - api.dashlytrack.app
-    - +.graph.instagram.com
-    - +.graph-fallback.instagram.com
-    - +.analytics.facebook.com
-    - +.facebookads.com
-    - +.pixel.facebook.com
-    - ads-img.mozilla.org
-    - ads.mozilla.org
-    - +.samsungadhub.com
-    - +.samsungads.com
-    - +.ads.yahoo.com
-    - +.gemini.yahoo.com
-    - +.ysm.yahoo.com
+    - +.a.mts.ru
+    - +.obs.mts.ru
+    - +.snapads.com
     - +.advertising.adobe.com
     - +.demdex.net
     - +.tubemogul.com
-    - +.clarity.ms
-    - +.microsoftads.com
-    - +.msads.net
-    - +.nelreports.net
-    - +.bingads.com
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com
-    - +.advertising.apple.com
-    - +.api-adservices.apple.com
-    - +.iadsdk.apple.com
-    - +.iad.apple.com
-    - +.qwapi.com
     - +.ad.mail.ru
     - +.ads.viqeo.tv
     - +.adsadvisor.io
@@ -90,8 +85,6 @@ payload:
     - top-staging.mail.ru
     - whiteline.mail.ru
     - xray.mail.ru
-    - +.log.dzen.ru
-    - +.ms.dzen.ru
     - +.adv.vk.com
     - +.analytics.vk.com
     - +.ms.vk.com
@@ -107,7 +100,20 @@ payload:
     - analytics.vk.ru
     - stats.vk-portal.net
     - target.vk.com
-    - +.snapads.com
+    - +.log.dzen.ru
+    - +.ms.dzen.ru
+    - +.ads-api.duolingo.com
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com
+    - +.samsungadhub.com
+    - +.samsungads.com
+    - +.clarity.ms
+    - +.microsoftads.com
+    - +.msads.net
+    - +.nelreports.net
+    - +.bingads.com
+    - +.browser.events.data.msn.cn
+    - +.browser.events.data.msn.com
     - +.adfox.ru
     - +.adfox.yandex.ru
     - +.admetrica.ru
@@ -149,6 +155,8 @@ payload:
     - mc.yango.com
     - pixel.yandex.com
     - report.ap.yandex-net.ru
+    - +.amazon-adsystem.com
+    - +.serving-sys.com
     - +.2mdn-cn.net
     - +.2mdn.net
     - +.admob-cn.com
@@ -203,9 +211,7 @@ payload:
     - +.urchin.com
     - analytics.google.com
     - +.ads.youtube.com
-    - +.ads-api.duolingo.com
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
+    - sentry.iptv.rt.ru
     - +.e.mindbox.ru
     - +.g.mindbox.ru
     - +.s.mindbox.ru
@@ -216,9 +222,3 @@ payload:
     - api.mindbox.ru
     - sentry.mindbox.ru
     - sentry.popmechanic.ru
-    - +.a.mts.ru
-    - +.obs.mts.ru
-    - sentry.iptv.rt.ru
-    - +.amazon-adsystem.com
-    - +.serving-sys.com
-    - sentry.hetzner.company
