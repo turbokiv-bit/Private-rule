@@ -69,9 +69,7 @@ payload:
     - +.ahmia.fi
     - +.fteproxy.org
     - +.zeronet.io
-    - +.v2ray.com
-    - +.v2ray.cool
-    - +.v2fly.org
+    - +.torproject.org
     - +.docs.rw
     - +.log.rw
     - +.remna.dev
@@ -90,21 +88,26 @@ payload:
     - +.c4rex.co
     - +.ipfs.io
     - +.ipfs.tech
+    - +.getlantern.org
+    - +.lantern.io
+    - +.paskoocheh.com
+    - +.softether.org
+    - +.pwnedpasswords.com
+    - +.haveibeenpwned.com
+    - +.wikiunblocked.org
+    - +.pao-pao.net
+    - +.manyvoices.news
+    - +.softether-download.com
+    - +.v2ray.com
+    - +.v2ray.cool
+    - +.v2fly.org
+    - +.opengw.net
+    - +.vpngate.jp
+    - +.vpngate.net
     - +.ceno.app
     - +.censorship.no
     - +.citizenlab.ca
     - +.citizenlab.org
-    - +.torproject.org
-    - +.softether-download.com
-    - +.softether.org
-    - +.pwnedpasswords.com
-    - +.haveibeenpwned.com
-    - +.getlantern.org
-    - +.lantern.io
-    - +.paskoocheh.com
-    - +.opengw.net
-    - +.vpngate.jp
-    - +.vpngate.net
     - +.epicbrowser.com
     - +.applecensorship.com
     - +.freebrowser.org
@@ -115,9 +118,6 @@ payload:
     - +.googleplaycensorship.com
     - +.greatfire.org
     - +.greatfirevpn.com
-    - +.manyvoices.news
-    - +.pao-pao.net
-    - +.wikiunblocked.org
     - +.ipfs.eternum.io
     - +.ipfs.lain.la
     - +.ipfs.fleek.co
