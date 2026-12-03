@@ -47,7 +47,6 @@ DOMAIN-SUFFIX,api.viu.now.com
 DOMAIN-SUFFIX,apkmirror.disqus.com
 DOMAIN-SUFFIX,apl-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,apple-tv-plus-press.apple.com
-DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com
@@ -99,7 +98,6 @@ DOMAIN-SUFFIX,clients1.google.com
 DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,cloudsync-prod.s3.amazonaws.com
-DOMAIN-SUFFIX,configuration-lb.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,copilot-telemetry-service.githubusercontent.com
 DOMAIN-SUFFIX,copilot-telemetry.githubusercontent.com
@@ -412,7 +410,6 @@ DOMAIN-SUFFIX,psg-int-eastus.cloudapp.net
 DOMAIN-SUFFIX,pubg1.battleye.com
 DOMAIN-SUFFIX,public-us-pingsx.api.clonoth.com
 DOMAIN-SUFFIX,publicca.googleapis.com
-DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,pvr-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,q676790b.pmhcjk.com
 DOMAIN-SUFFIX,qualcomm.sc.omtrdc.net
@@ -765,7 +762,6 @@ DOMAIN-SUFFIX,wwis-dubc1-vip96.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip97.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip98.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip99.adobe.com
-DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,www.microsoft.com
 DOMAIN-SUFFIX,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,xtls.github.io
