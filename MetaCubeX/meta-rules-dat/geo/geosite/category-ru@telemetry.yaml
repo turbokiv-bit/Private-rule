@@ -1,6 +1,5 @@
 payload:
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
+    - sentry.x5.ru
     - stats.avito.ru
     - sentry.ozon.ru
     - analytics-stage.wildberries.ru
@@ -8,27 +7,13 @@ payload:
     - marketplace-sentry.wb.ru
     - sentry.wb.ru
     - web-analytics.wildberries.ru
-    - metrika.kontur.ru
-    - sentry.kontur.host
     - error-tracking.megamarket.tech
     - metrics.21-school.ru
     - sentry.sberauto.com
     - tracing-http.megamarket.tech
     - +.clickstream.sberbank.ru
-    - +.apptracer.ru
-    - +.metrics.viqeo.tv
-    - sentry-ng.g.smailru.net
-    - srch-telemeter10.g.smailru.net
-    - sentry.dev-my.com
-    - sentry.dev-my.games
-    - sentry.rustore.ru
-    - sentry.viqeo.tv
-    - stats.dahlmessenger.com
-    - stats.dev.telega.info
-    - stats.rustore.ru
-    - stats.telega.info
-    - +.log.dzen.ru
-    - stats.vk-portal.net
+    - metrika.kontur.ru
+    - sentry.kontur.host
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -47,6 +32,21 @@ payload:
     - mc.yandex.com
     - mc.yandex.net
     - mc.yango.com
-    - sentry.x5.ru
     - +.clickstream.sberbank.ru
+    - +.apptracer.ru
+    - +.metrics.viqeo.tv
+    - sentry-ng.g.smailru.net
+    - srch-telemeter10.g.smailru.net
+    - sentry.dev-my.com
+    - sentry.dev-my.games
+    - sentry.rustore.ru
+    - sentry.viqeo.tv
+    - stats.dahlmessenger.com
+    - stats.dev.telega.info
+    - stats.rustore.ru
+    - stats.telega.info
+    - stats.vk-portal.net
+    - +.log.dzen.ru
     - sentry.iptv.rt.ru
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru

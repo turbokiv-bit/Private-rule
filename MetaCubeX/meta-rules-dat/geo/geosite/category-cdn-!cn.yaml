@@ -7,8 +7,6 @@ payload:
     - +.gcdn.co
     - +.gcore.com
     - +.gcore.pro
-    - +.stackpath.com
-    - +.stackpath.dev
     - +.ak1.net
     - +.aka-ai.com
     - +.aka-ai.net
@@ -77,21 +75,6 @@ payload:
     - +.iamakamai.net
     - +.soasta-dswb.com
     - +.srtcdn.net
-    - +.fastly-edge.com
-    - +.fastly-insights.com
-    - +.fastly-terrarium.com
-    - +.fastly.com
-    - +.fastly.io
-    - +.fastly.net
-    - +.fastlydns.net
-    - +.fastlylabs.com
-    - +.fastlylb.net
-    - +.quantil.com
-    - +.vrcdn.cloud
-    - +.vrcdn.live
-    - +.vrcdn.video
-    - +.cdn77.com
-    - +.cdn77.org
     - +.argotunnel.com
     - +.browser.run
     - +.cfargotunnel.com
@@ -149,9 +132,6 @@ payload:
     - +.cloudflare-ipfs.com
     - +.imgix.com
     - +.imgix.net
-    - +.esm.run
-    - +.jsdelivr.com
-    - +.jsdelivr.net
     - +.delvenetworks.com
     - +.limelight.com
     - +.lldns.net
@@ -160,6 +140,26 @@ payload:
     - +.llnw.net
     - +.llnwd.net
     - +.llnwi.net
+    - +.quantil.com
+    - +.stackpath.com
+    - +.stackpath.dev
+    - +.vrcdn.cloud
+    - +.vrcdn.live
+    - +.vrcdn.video
+    - +.cdn77.com
+    - +.cdn77.org
+    - +.fastly-edge.com
+    - +.fastly-insights.com
+    - +.fastly-terrarium.com
+    - +.fastly.com
+    - +.fastly.io
+    - +.fastly.net
+    - +.fastlydns.net
+    - +.fastlylabs.com
+    - +.fastlylb.net
+    - +.esm.run
+    - +.jsdelivr.com
+    - +.jsdelivr.net
     - +.pagecdn.com
     - +.pagecdn.io
     - +.akamai.co.kr

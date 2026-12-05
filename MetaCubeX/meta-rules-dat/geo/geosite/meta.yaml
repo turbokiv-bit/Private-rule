@@ -3,6 +3,16 @@ payload:
     - developers.facebook.com
     - +.atmeta.com
     - +.meta.com
+    - +.fbmessenger.com
+    - +.m.me
+    - +.messenger.com
+    - +.nbabot.net
+    - +.llama.com
+    - +.meta.ai
+    - +.metaaiusercontent.com
+    - +.metaaivm.com
+    - +.muse.ai
+    - +.vibes.ai
     - +.binoculus.com
     - +.buyoculus.com
     - +.ocul.us
@@ -541,16 +551,6 @@ payload:
     - +.onlineinstagram.com
     - +.web-instagram.net
     - +.wwwinstagram.com
-    - +.fbmessenger.com
-    - +.m.me
-    - +.messenger.com
-    - +.nbabot.net
-    - +.llama.com
-    - +.meta.ai
-    - +.metaaiusercontent.com
-    - +.metaaivm.com
-    - +.muse.ai
-    - +.vibes.ai
     - +.analytics.facebook.com
     - +.facebookads.com
     - +.pixel.facebook.com

@@ -1,11 +1,12 @@
 payload:
     - edu.tinkoff.ru
     - education.tbank.ru
-    - +.novikom.ru
-    - +.tinkoffjournal.ru
+    - +.norvikbank.ru
+    - +.jfn.su
     - +.alfabank.st
-    - +.alfa.me
+    - +.alfadirect.ru
     - +.myapelsin.ru
+    - +.payzonaecom.com
     - +.bank131.com
     - +.bank131.ru
     - +.isnbank.ru
@@ -92,7 +93,7 @@ payload:
     - +.best2pay.net
     - +.koronapay.com
     - +.moneta.ru
-    - +.nspk.ru
+    - +.novobank.ru
     - +.rbsgate.com
     - +.rbsuat.com
     - +.rncoluminis.ru
@@ -116,7 +117,7 @@ payload:
     - +.autokreditbank.ru
     - +.avangard.ru
     - +.aversbank.ru
-    - +.ns-bank.ru
+    - +.bancaintesa.ru
     - +.bank-arzamas.ru
     - +.bank-hlynov.ru
     - +.bankermak.ru
@@ -176,10 +177,10 @@ payload:
     - +.nico-bank.ru
     - +.nipbank.ru
     - +.noosferabank.ru
-    - +.norvikbank.ru
-    - +.alfadirect.ru
+    - +.rosbank-capital.ru
     - +.alfabank.ru
-    - +.bancaintesa.ru
+    - +.nspk.ru
+    - +.ns-bank.ru
     - +.nskbl.ru
     - +.okbank.ru
     - +.orbank.ru
@@ -274,7 +275,7 @@ payload:
     - +.it-katok.ru
     - +.it-picnic.ru
     - +.it-piknik.ru
-    - +.jfn.su
+    - +.novikom.ru
     - +.jira-tcsbank.ru
     - +.jump.taxi
     - +.jumpwork.ru
@@ -292,7 +293,7 @@ payload:
     - +.rbcredit.ru
     - +.rf-sim-mobile.ru
     - +.rosbank-auto.ru
-    - +.rosbank-capital.ru
+    - +.alfa.me
     - +.rosbank-credit.com
     - +.rosbank-dom.ru
     - +.rosbank-leasing.ru
@@ -338,7 +339,7 @@ payload:
     - +.tinkoffcapital.ru
     - +.tinkoffinsurance.ru
     - +.tinkoffinsurancefuture.ru
-    - +.novobank.ru
+    - +.tinkoffjournal.ru
     - +.tinkoffmobile.com
     - +.tinsurance.ru
     - +.tinsurancefuture.ru
