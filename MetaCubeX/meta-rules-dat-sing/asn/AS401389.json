@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "ip_cidr": "2602:f7ee:ff::/48"
+      "ip_cidr": "2602:f7ee:dd::/48"
     }
   ]
 }

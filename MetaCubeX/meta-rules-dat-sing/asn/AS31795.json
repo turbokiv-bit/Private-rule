@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "ip_cidr": "2602:f2d8:d2c::/48"
+      "ip_cidr": "2602:f2d8::/36"
     }
   ]
 }
