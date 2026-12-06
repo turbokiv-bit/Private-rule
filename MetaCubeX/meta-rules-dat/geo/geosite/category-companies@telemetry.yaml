@@ -1,5 +1,12 @@
 payload:
-    - sentry.hetzner.company
+    - +.adobestats.io
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - update.crashlytics.com
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -18,36 +25,6 @@ payload:
     - mc.yandex.com
     - mc.yandex.net
     - mc.yango.com
-    - +.adobestats.io
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - update.crashlytics.com
-    - +.applicationinsights.io
-    - +.applicationinsights.net
-    - +.aria.ms
-    - +.data.microsoft.com
-    - +.telemetry.microsoft.com
-    - +.nelreports.net
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com
-    - +.in.applicationinsights.azure.com
-    - dc.applicationinsights.azure.com
-    - live.applicationinsights.azure.com
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
-    - sentry.iptv.rt.ru
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
     - +.apptracer.ru
     - +.metrics.viqeo.tv
     - sentry-ng.g.smailru.net
@@ -62,3 +39,26 @@ payload:
     - stats.telega.info
     - stats.vk-portal.net
     - +.log.dzen.ru
+    - sentry.iptv.rt.ru
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com
+    - +.applicationinsights.io
+    - +.applicationinsights.net
+    - +.aria.ms
+    - +.data.microsoft.com
+    - +.telemetry.microsoft.com
+    - +.nelreports.net
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
+    - +.browser.events.data.msn.cn
+    - +.browser.events.data.msn.com
+    - +.in.applicationinsights.azure.com
+    - dc.applicationinsights.azure.com
+    - live.applicationinsights.azure.com
+    - sentry.hetzner.company
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
