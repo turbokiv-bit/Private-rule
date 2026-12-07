@@ -1,12 +1,26 @@
 payload:
-    - +.adobestats.io
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com
     - crashlyticsreports-pa.googleapis.com
     - firebase-settings.crashlytics.com
     - firebaselogging-pa.googleapis.com
     - firebaselogging.googleapis.com
     - update.crashlytics.com
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
+    - +.apptracer.ru
+    - +.metrics.viqeo.tv
+    - sentry-ng.g.smailru.net
+    - srch-telemeter10.g.smailru.net
+    - sentry.dev-my.com
+    - sentry.dev-my.games
+    - sentry.rustore.ru
+    - sentry.viqeo.tv
+    - stats.dahlmessenger.com
+    - stats.dev.telega.info
+    - stats.rustore.ru
+    - stats.telega.info
+    - stats.vk-portal.net
+    - +.log.dzen.ru
+    - sentry.hetzner.company
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -25,29 +39,19 @@ payload:
     - mc.yandex.com
     - mc.yandex.net
     - mc.yango.com
-    - +.apptracer.ru
-    - +.metrics.viqeo.tv
-    - sentry-ng.g.smailru.net
-    - srch-telemeter10.g.smailru.net
-    - sentry.dev-my.com
-    - sentry.dev-my.games
-    - sentry.rustore.ru
-    - sentry.viqeo.tv
-    - stats.dahlmessenger.com
-    - stats.dev.telega.info
-    - stats.rustore.ru
-    - stats.telega.info
-    - stats.vk-portal.net
-    - +.log.dzen.ru
     - sentry.iptv.rt.ru
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
+    - +.adobestats.io
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
     - +.applicationinsights.io
     - +.applicationinsights.net
     - +.aria.ms
     - +.data.microsoft.com
     - +.telemetry.microsoft.com
     - +.nelreports.net
+    - +.in.applicationinsights.azure.com
+    - dc.applicationinsights.azure.com
+    - live.applicationinsights.azure.com
     - +.cafe.github.com
     - +.collector.github.com
     - copilot-telemetry-service.githubusercontent.com
@@ -56,9 +60,5 @@ payload:
     - rt.services.visualstudio.com
     - +.browser.events.data.msn.cn
     - +.browser.events.data.msn.com
-    - +.in.applicationinsights.azure.com
-    - dc.applicationinsights.azure.com
-    - live.applicationinsights.azure.com
-    - sentry.hetzner.company
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru

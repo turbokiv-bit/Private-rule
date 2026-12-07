@@ -2,7 +2,7 @@ payload:
     - edu.tinkoff.ru
     - education.tbank.ru
     - +.norvikbank.ru
-    - +.jfn.su
+    - +.rbcredit.ru
     - +.alfabank.st
     - +.alfadirect.ru
     - +.myapelsin.ru
@@ -152,7 +152,7 @@ payload:
     - +.finambank.ru
     - +.finstarbank.ru
     - +.forabank.ru
-    - +.tinkoff-edu.ru
+    - +.spasibosberbank.ru
     - +.forshtadt.ru
     - +.gaztransbank.ru
     - +.gebank.ru
@@ -177,7 +177,7 @@ payload:
     - +.nico-bank.ru
     - +.nipbank.ru
     - +.noosferabank.ru
-    - +.rosbank-capital.ru
+    - +.t-capital-funds.ru
     - +.alfabank.ru
     - +.nspk.ru
     - +.ns-bank.ru
@@ -196,9 +196,9 @@ payload:
     - +.resocreditbank.ru
     - +.rsb.ru
     - +.rshb.ru
-    - +.prodcontest.com
-    - +.cu.ru
-    - +.centraluniversity.ru
+    - +.spasibosb.ru
+    - +.spasibobonus.ru
+    - +.spasibo.market
     - +.sbibankllc.ru
     - +.sdm.ru
     - +.seb.ru
@@ -211,7 +211,7 @@ payload:
     - +.smbcr-bank.ru
     - +.sngb.ru
     - +.socium-bank.ru
-    - +.xn--h1ao.site
+    - +.spasibo.digital
     - +.svoi.ru
     - +.tagbank.ru
     - +.tatsotsbank.ru
@@ -230,21 +230,6 @@ payload:
     - +.vlbb.ru
     - +.wb-bank.ru
     - +.ziraatbank.ru
-    - +.bps-sberbank.by
-    - +.sber-bank.by
-    - +.sber.ru
-    - +.sberbank.com
-    - +.sberbank.ru
-    - +.sbrf.ru
-    - +.yookassa.ru
-    - +.yoomoney.ru
-    - +.cplsb.ru
-    - +.sberspasibo.ru
-    - +.spasibo.digital
-    - +.spasibo.market
-    - +.spasibobonus.ru
-    - +.spasibosb.ru
-    - +.spasibosberbank.ru
     - +.xn----7sbhmncai5a0arm7c1e.xn--p1ai
     - +.xn----8sbkfzespdwig.xn--p1ai
     - +.xn----8sbwjbxyd.xn--p1ai
@@ -275,7 +260,7 @@ payload:
     - +.it-katok.ru
     - +.it-picnic.ru
     - +.it-piknik.ru
-    - +.novikom.ru
+    - +.jfn.su
     - +.jira-tcsbank.ru
     - +.jump.taxi
     - +.jumpwork.ru
@@ -290,10 +275,10 @@ payload:
     - +.phoenix-ca.ru
     - +.private-banking.ru
     - +.rbcollect.ru
-    - +.rbcredit.ru
+    - +.novikom.ru
     - +.rf-sim-mobile.ru
     - +.rosbank-auto.ru
-    - +.alfa.me
+    - +.rosbank-capital.ru
     - +.rosbank-credit.com
     - +.rosbank-dom.ru
     - +.rosbank-leasing.ru
@@ -308,7 +293,7 @@ payload:
     - +.t-bank-app.su
     - +.t-bank.by
     - +.t-calls.ru
-    - +.t-capital-funds.ru
+    - +.alfa.me
     - +.t-cpa.ru
     - +.t-dengi.ru
     - +.t-finance.group
@@ -350,6 +335,21 @@ payload:
     - +.xn--90aifd0az.shop
     - +.xn--b1aechhj6bof8g5a.site
     - +.xn--d1abkf4ap.fun
+    - +.xn--h1ao.site
+    - +.centraluniversity.ru
+    - +.cu.ru
+    - +.prodcontest.com
+    - +.tinkoff-edu.ru
+    - +.bps-sberbank.by
+    - +.sber-bank.by
+    - +.sber.ru
+    - +.sberbank.com
+    - +.sberbank.ru
+    - +.sbrf.ru
+    - +.yookassa.ru
+    - +.yoomoney.ru
+    - +.cplsb.ru
+    - +.sberspasibo.ru
     - +.ssb.msk.ru
     - +.ru.ccb.com
     - +.finance.ozon.ru
