@@ -1,5 +1,11 @@
 payload:
     - +.fussengroup.com
+    - +.cisco.cn
+    - +.cisco.com.cn
+    - +.network-auth.cn
+    - +.webex.com.cn
+    - drivers.amd.com
+    - +.stmicroelectronics.com.cn
     - +.alphassl.com
     - +.easy-signing.com
     - +.globalsign.cn
@@ -7,8 +13,6 @@ payload:
     - +.globalsigncdn.com
     - cdn.globalsigncdn.com.cdn.cloudflare.net
     - crl.globalsign.net
-    - +.aoruszone.cn
-    - +.gigabyte.cn
     - +.dynamics.cn
     - +.engkoo.com
     - +.lync.cn
@@ -93,6 +97,11 @@ payload:
     - volic.download.prss.microsoft.com
     - vz.download.prss.microsoft.com
     - windbg.download.prss.microsoft.com
+    - +.microsoftreactor.cn
+    - +.microsoftreactor.com.cn
+    - +.reactorms.com.cn
+    - download.visualstudio.microsoft.com
+    - vscode.download.prss.microsoft.com
     - +.microsoftnews.cn
     - +.msn.cn
     - +.xboxlive.cn
@@ -193,22 +202,7 @@ payload:
     - +.r.bing.com
     - +.th.bing.com
     - bj1.api.bing.com
-    - +.microsoftreactor.cn
-    - +.microsoftreactor.com.cn
-    - +.reactorms.com.cn
-    - download.visualstudio.microsoft.com
-    - vscode.download.prss.microsoft.com
-    - drivers.amd.com
     - +.acer.com.cn
-    - +.adobedc.cn
-    - +.dell-brand.com
-    - +.dell.com.cn
-    - +.dell-alw.com
-    - +.dellemc.com.cn
-    - +.dellmobile.cn
-    - +.delltechnologies.com.cn
-    - +.platform.dell.com
-    - +.hpstore.cn
     - +.google.cn
     - +.g.cn
     - +.gkecnapps.cn
@@ -321,10 +315,6 @@ payload:
     - www.destinationurl.com
     - www.gstatic.com
     - www.pxcc.com
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - update.crashlytics.com
-    - redirector.c.play.google.com
     - +.ggpht.cn
     - pki-goog.l.google.com
     - c.pki.goog
@@ -333,11 +323,18 @@ payload:
     - crl.pki.goog
     - crls.pki.goog
     - ocsp.pki.goog
-    - account-cn.alibabacloud.com
-    - api.alibabacloud.com
-    - cn.alibabacloud.com
-    - status.alibabacloud.com
-    - +.intel.cn
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - update.crashlytics.com
+    - redirector.c.play.google.com
+    - +.aoruszone.cn
+    - +.gigabyte.cn
+    - +.att.cn
+    - +.attcorp.cn
+    - +.sandisk.cn
+    - +.razerapi.com
+    - +.razersynapse.com
+    - +.razerzone.com
     - +.kaspersky.com.cn
     - activation-v2.kaspersky.com
     - activation-v2.geo.kaspersky.com
@@ -435,105 +432,10 @@ payload:
     - s17.upd.kaspersky.com
     - s18.upd.kaspersky.com
     - s19.upd.kaspersky.com
-    - +.gpsonextra.net
-    - +.izatcloud.net
-    - +.qceventscenter.com.cn
-    - +.qualcomm.cn
-    - +.qualcomm.cn.cdn.cloudflare.net
-    - +.xtracloud.cn
-    - +.samsung.com.cn
-    - +.samsungcloudcn.com
-    - +.samsungeshop.com.cn
-    - +.samsunghealthcn.com
-    - +.heptio.cn
-    - +.cisco.cn
-    - +.cisco.com.cn
-    - +.network-auth.cn
-    - +.webex.com.cn
-    - +.aboutamazon.cn
-    - +.alexafund.cn
-    - +.alexafund.com.cn
-    - +.amazon.cn
-    - +.amazonbusiness.cn
-    - +.amazonbusiness.com.cn
-    - +.amazonchoice.cn
-    - +.amazonchoice.com.cn
-    - +.amazonchoices.cn
-    - +.amazonchoices.com.cn
-    - +.amazoninspire.cn
-    - +.amazoninspire.com.cn
-    - +.amazonlaunchpad.cn
-    - +.amazonlaunchpad.com.cn
-    - +.amazonlending.com.cn
-    - +.amazonnow.cn
-    - +.amazonnow.com.cn
-    - +.assoc-amazon.cn
-    - +.primeday.cn
-    - +.primeday.com.cn
-    - +.yamaxun.cn
-    - +.z.cn
-    - images-cn.ssl-images-amazon.com
-    - images-cn-8.ssl-images-amazon.com
-    - +.kindle.cn
-    - +.kindleoasis.cn
-    - +.kindleoasis.com.cn
-    - +.amazonprimevideo.cn
-    - +.amazonprimevideo.com.cn
-    - +.a2z.org.cn
-    - +.amazonaws.cn
-    - +.amazonaws.com.cn
-    - +.amazonwebservices.cn
-    - +.amazonwebservices.com.cn
-    - +.amazonworkdocs.cn
-    - +.amazonworkdocs.com.cn
-    - +.asfiovnxocqpcry.com.cn
-    - +.aws-border.cn
-    - +.aws-icp-domain-manager.cn
-    - +.awsapps.cn
-    - +.awsapps.com.cn
-    - +.awsstatic.cn
-    - +.cloudfront-cn.net
-    - +.cloudfront-test.cn
-    - +.cloudfront.cn
-    - +.nwcdcloud.cn
-    - +.nwcdcloud.com.cn
-    - +.nwcddns.cn
-    - +.nwcdinfosec.cn
-    - +.route53.cn
-    - +.sagemaker.com.cn
-    - +.amzndns-cn.biz
-    - +.amzndns-cn.cn
-    - +.amzndns-cn.com
-    - +.amzndns-cn.net
-    - +.duolingo.cn
-    - +.geforce.cn
-    - +.gputechconf.cn
-    - +.nvidia.cn
-    - cn.download.nvidia.com
-    - +.louisvuitton.cn
-    - +.lvcampaign.com
-    - +.quickconnect.cn
-    - +.synology.cn
-    - +.stmicroelectronics.com.cn
-    - +.yandex-ad.cn
-    - +.razerapi.com
-    - +.razersynapse.com
-    - +.razerzone.com
-    - +.amplifi.com.cn
-    - +.frontrow.com.cn
-    - +.ubnt.com
-    - +.ubnt.com.cn
-    - +.ui.com.cn
-    - +.uum.com.cn
-    - +.uwn.com
-    - +.sandisk.cn
-    - +.yahoo.cn
-    - +.yahoo.com.cn
-    - +.asus.com.cn
-    - +.mycloudnas.com
-    - +.myqnapcloud.cn
-    - +.qlinkto.cn
-    - +.qnap.com.cn
+    - account-cn.alibabacloud.com
+    - api.alibabacloud.com
+    - cn.alibabacloud.com
+    - status.alibabacloud.com
     - +.apple.cn
     - +.apple.com.cn
     - +.apple-appstore.cn
@@ -738,21 +640,6 @@ payload:
     - www.apple.com
     - www.apple.com.edgekey.net.globalredir.akadns.net
     - xp.apple.com
-    - amp-api-edge.music.apple.com
-    - amp-api.music.apple.com
-    - js-cdn.music.apple.com
-    - music.apple.com
-    - musicstatus.music.apple.com
-    - play.music.apple.com
-    - speedysub.music.apple.com
-    - certs-lb.apple.com.akadns.net
-    - certs.apple.com
-    - crl-lb.apple.com.akadns.net
-    - crl.apple.com
-    - ocsp.apple.com
-    - ocsp2.apple.com
-    - valid.apple.com
-    - valid.origin-apple.com.akadns.net
     - +.beats1.cn
     - +.beats1.com.cn
     - +.beats2.com.cn
@@ -760,13 +647,6 @@ payload:
     - +.beatsbydre.com
     - +.beatsbydre.com.cn
     - +.beatsep.cn
-    - +.apple-icloud.cn
-    - +.appleicloud.cn
-    - +.icloud-apple.cn
-    - +.icloud-content.com.cn
-    - +.icloud.com.cn
-    - +.icloud.net.cn
-    - +.icloudapple.cn
     - +.apple-itunes.cn
     - +.itunes-apple.cn
     - +.itunesapple.cn
@@ -834,11 +714,131 @@ payload:
     - +.researchkit.com.cn
     - +.swiftui.cn
     - +.swiftui.com.cn
+    - amp-api-edge.music.apple.com
+    - amp-api.music.apple.com
+    - js-cdn.music.apple.com
+    - music.apple.com
+    - musicstatus.music.apple.com
+    - play.music.apple.com
+    - speedysub.music.apple.com
     - amp-api.podcasts.apple.com
     - podcasts.apple.com
+    - +.apple-icloud.cn
+    - +.appleicloud.cn
+    - +.icloud-apple.cn
+    - +.icloud-content.com.cn
+    - +.icloud.com.cn
+    - +.icloud.net.cn
+    - +.icloudapple.cn
+    - certs-lb.apple.com.akadns.net
+    - certs.apple.com
+    - crl-lb.apple.com.akadns.net
+    - crl.apple.com
+    - ocsp.apple.com
+    - ocsp2.apple.com
+    - valid.apple.com
+    - valid.origin-apple.com.akadns.net
+    - +.louisvuitton.cn
+    - +.lvcampaign.com
+    - +.hpstore.cn
+    - +.teamviewer.cn
+    - +.adobedc.cn
+    - +.heptio.cn
+    - +.dell-brand.com
+    - +.dell.com.cn
+    - +.dell-alw.com
+    - +.dellemc.com.cn
+    - +.dellmobile.cn
+    - +.delltechnologies.com.cn
+    - +.platform.dell.com
+    - +.aboutamazon.cn
+    - +.alexafund.cn
+    - +.alexafund.com.cn
+    - +.amazon.cn
+    - +.amazonbusiness.cn
+    - +.amazonbusiness.com.cn
+    - +.amazonchoice.cn
+    - +.amazonchoice.com.cn
+    - +.amazonchoices.cn
+    - +.amazonchoices.com.cn
+    - +.amazoninspire.cn
+    - +.amazoninspire.com.cn
+    - +.amazonlaunchpad.cn
+    - +.amazonlaunchpad.com.cn
+    - +.amazonlending.com.cn
+    - +.amazonnow.cn
+    - +.amazonnow.com.cn
+    - +.assoc-amazon.cn
+    - +.primeday.cn
+    - +.primeday.com.cn
+    - +.yamaxun.cn
+    - +.z.cn
+    - images-cn.ssl-images-amazon.com
+    - images-cn-8.ssl-images-amazon.com
+    - +.a2z.org.cn
+    - +.amazonaws.cn
+    - +.amazonaws.com.cn
+    - +.amazonwebservices.cn
+    - +.amazonwebservices.com.cn
+    - +.amazonworkdocs.cn
+    - +.amazonworkdocs.com.cn
+    - +.asfiovnxocqpcry.com.cn
+    - +.aws-border.cn
+    - +.aws-icp-domain-manager.cn
+    - +.awsapps.cn
+    - +.awsapps.com.cn
+    - +.awsstatic.cn
+    - +.cloudfront-cn.net
+    - +.cloudfront-test.cn
+    - +.cloudfront.cn
+    - +.nwcdcloud.cn
+    - +.nwcdcloud.com.cn
+    - +.nwcddns.cn
+    - +.nwcdinfosec.cn
+    - +.route53.cn
+    - +.sagemaker.com.cn
+    - +.amzndns-cn.biz
+    - +.amzndns-cn.cn
+    - +.amzndns-cn.com
+    - +.amzndns-cn.net
+    - +.kindle.cn
+    - +.kindleoasis.cn
+    - +.kindleoasis.com.cn
+    - +.amazonprimevideo.cn
+    - +.amazonprimevideo.com.cn
+    - +.gpsonextra.net
+    - +.izatcloud.net
+    - +.qceventscenter.com.cn
+    - +.qualcomm.cn
+    - +.qualcomm.cn.cdn.cloudflare.net
+    - +.xtracloud.cn
     - +.canon.cn
     - +.canon.com.cn
+    - +.intel.cn
+    - +.asus.com.cn
+    - +.yahoo.cn
+    - +.yahoo.com.cn
+    - +.mycloudnas.com
+    - +.myqnapcloud.cn
+    - +.qlinkto.cn
+    - +.qnap.com.cn
+    - +.duolingo.cn
+    - +.samsung.com.cn
+    - +.samsungcloudcn.com
+    - +.samsungeshop.com.cn
+    - +.samsunghealthcn.com
     - +.panasonic.cn
-    - +.teamviewer.cn
-    - +.att.cn
-    - +.attcorp.cn
+    - +.geforce.cn
+    - +.gputechconf.cn
+    - +.nvidia.cn
+    - cn.download.nvidia.com
+    - +.amplifi.com.cn
+    - +.frontrow.com.cn
+    - +.ubnt.com
+    - +.ubnt.com.cn
+    - +.ui.com.cn
+    - +.uum.com.cn
+    - +.uwn.com
+    - +.quickconnect.cn
+    - +.synology.cn
+    - +.yandex-ad.cn
