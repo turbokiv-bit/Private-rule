@@ -1,12 +1,20 @@
 payload:
+    - DOMAIN,error-tracking.megamarket.tech
+    - DOMAIN,metrics.21-school.ru
+    - DOMAIN,sentry.sberauto.com
+    - DOMAIN,tracing-http.megamarket.tech
+    - DOMAIN-SUFFIX,clickstream.sberbank.ru
+    - DOMAIN,sentry.iptv.rt.ru
+    - DOMAIN,sentry.x5.ru
+    - DOMAIN,stats.avito.ru
     - DOMAIN,sentry.ozon.ru
     - DOMAIN,analytics-stage.wildberries.ru
     - DOMAIN,analytics.wildberries.ru
     - DOMAIN,marketplace-sentry.wb.ru
     - DOMAIN,sentry.wb.ru
     - DOMAIN,web-analytics.wildberries.ru
-    - DOMAIN,stats.avito.ru
-    - DOMAIN,sentry.x5.ru
+    - DOMAIN,sentry.mindbox.ru
+    - DOMAIN,sentry.popmechanic.ru
     - DOMAIN-SUFFIX,clickstream.sberbank.ru
     - DOMAIN,metrika.kontur.ru
     - DOMAIN,sentry.kontur.host
@@ -24,14 +32,6 @@ payload:
     - DOMAIN,stats.telega.info
     - DOMAIN-SUFFIX,log.dzen.ru
     - DOMAIN,stats.vk-portal.net
-    - DOMAIN,sentry.iptv.rt.ru
-    - DOMAIN,sentry.mindbox.ru
-    - DOMAIN,sentry.popmechanic.ru
-    - DOMAIN,error-tracking.megamarket.tech
-    - DOMAIN,metrics.21-school.ru
-    - DOMAIN,sentry.sberauto.com
-    - DOMAIN,tracing-http.megamarket.tech
-    - DOMAIN-SUFFIX,clickstream.sberbank.ru
     - DOMAIN-SUFFIX,appmetrica.yandex.com
     - DOMAIN-SUFFIX,appmetrica.yandex.net
     - DOMAIN-SUFFIX,appmetrica.yandex.ru
