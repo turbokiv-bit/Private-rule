@@ -1,72 +1,4 @@
 payload:
-    - +.c.mi.com
-    - +.global.market.xiaomi.com
-    - +.easebar.com
-    - +.airchina.ae
-    - +.airchina.at
-    - +.airchina.ca
-    - +.airchina.ch
-    - +.airchina.co.id
-    - +.airchina.co.in
-    - +.airchina.co.th
-    - +.airchina.co.uk
-    - +.airchina.com.au
-    - +.airchina.com.br
-    - +.airchina.com.my
-    - +.airchina.com.ph
-    - +.airchina.com.tw
-    - +.airchina.de
-    - +.airchina.dk
-    - +.airchina.es
-    - +.airchina.fr
-    - +.airchina.gr
-    - +.airchina.hk
-    - +.airchina.hu
-    - +.airchina.it
-    - +.airchina.jp
-    - +.airchina.kr
-    - +.airchina.nz
-    - +.airchina.se
-    - +.airchina.sg
-    - +.airchina.us
-    - +.airchina.vn
-    - +.bilibili.tv
-    - +.biliintl.com
-    - +.dreamcast.hk
-    - upos-hz-mirrorakam.akamaized.net
-    - +.chinaunicom.com.hk
-    - +.chinaunicomglobal.com
-    - +.cuguplus.com
-    - +.cuniq.com
-    - +.cuniq.sg
-    - +.deepin.io
-    - +.deepin.org
-    - +.thepoizon.ru
-    - +.gryphline.cn
-    - +.gryphline.com
-    - +.gryphline.com.cn
-    - +.gryphline.net
-    - +.hg-cdn.com
-    - +.skport.com
-    - +.vivoglobal.com
-    - +.iq.com
-    - +.pingan.com.hk
-    - +.aufit-air.com
-    - +.aux-global.com
-    - +.auxair.com
-    - +.auxcac.cn
-    - +.auxsmart.com
-    - +.sanxingelectric.com
-    - +.shinflow.com
-    - +.speedtest.hk.chinamobile.com
-    - +.speedtestbb.hk.chinamobile.com
-    - +.esp32.com
-    - +.esp8266.com
-    - +.espressif.com
-    - community.oneplus.com
-    - +.bochk.com
-    - +.ccbintl.com.hk
-    - +.ccbseoul.com
     - +.icbc-at.com
     - +.icbc-cz.com
     - +.icbc-ltd.com
@@ -112,7 +44,118 @@ payload:
     - +.icbcthai.com
     - +.icbkfs.com
     - +.icbkus.com
-    - +.emsec.hk
+    - +.iq.com
+    - +.aufit-air.com
+    - +.aux-global.com
+    - +.auxair.com
+    - +.auxcac.cn
+    - +.auxsmart.com
+    - +.sanxingelectric.com
+    - +.shinflow.com
+    - +.byteglb.com
+    - +.byteoversea.com
+    - +.byteoversea.net
+    - +.ibytedtos.com
+    - +.ibyteimg.com
+    - bytedance.map.fastly.net
+    - +.capcut.com
+    - +.capcutcdn-us.com
+    - +.bytedapm.com
+    - +.muscdn.com
+    - +.musical.ly
+    - +.tik-tokapi.com
+    - +.tiktok-minis.com
+    - +.tiktok-row.net
+    - +.tiktok.com
+    - +.tiktokcdn-eu.com
+    - +.tiktokcdn-us.com
+    - +.tiktokcdn.com
+    - +.tiktokd.net
+    - +.tiktokd.org
+    - +.tiktokeu-cdn.com
+    - +.tiktokglobalshopv.com
+    - +.tiktokminis.us
+    - +.tiktokrow-cdn.com
+    - +.tiktokshop.com
+    - +.tiktokstaticb.com
+    - +.tiktokv.com
+    - +.tiktokv.eu
+    - +.tiktokv.us
+    - +.tiktokvapp.com
+    - +.tiktokw.eu
+    - +.tiktokw.us
+    - +.ttcdn-us.com
+    - +.ttlivecdn.com
+    - +.ttoverseaus.net
+    - +.ttwstatic.com
+    - +.tiktokcdn-us.com.edgesuite.net
+    - +.tiktokcdn.com.akamaized.net
+    - +.tiktokcdn.com.edgesuite.net
+    - +.tiktokv.com.edgekey.net
+    - +.tiktokv.com.edgesuite.net
+    - p16-tiktokcdn-com.akamaized.net
+    - p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
+    - roovza-launches.appsflyersdk.com
+    - roovza.inapps.appsflyersdk.com
+    - roovza.launches.appsflyersdk.com
+    - roovza.skadsdk.appsflyersdk.com
+    - +.coze.com
+    - +.marscode.com
+    - +.trae.ai
+    - +.cici.com
+    - +.ciciai.com
+    - +.ciciaicdn.com
+    - +.dola.com
+    - +.analytics.tiktok.com
+    - +.chinatelecomglobal.com
+    - +.chinatelecomhk.com
+    - +.ctexcel.ca
+    - +.ctexcel.com
+    - +.ctexcel.com.hk
+    - +.ctexcel.fr
+    - +.ctexcel.us
+    - +.chinaunicom.com.hk
+    - +.chinaunicomglobal.com
+    - +.cuguplus.com
+    - +.cuniq.com
+    - +.cuniq.sg
+    - +.deepin.io
+    - +.deepin.org
+    - +.thepoizon.ru
+    - +.pingan.com.hk
+    - +.bochk.com
+    - +.didi-food.com
+    - +.didiaustralia.blog
+    - +.didiglobal.com
+    - +.didimobility.co.jp
+    - +.gryphline.cn
+    - +.gryphline.com
+    - +.gryphline.com.cn
+    - +.gryphline.net
+    - +.hg-cdn.com
+    - +.skport.com
+    - +.vivoglobal.com
+    - +.rednote.com
+    - +.rednote.com.my
+    - +.rednotecdn.com
+    - +.speedtest.hk.chinamobile.com
+    - +.speedtestbb.hk.chinamobile.com
+    - +.esp32.com
+    - +.esp8266.com
+    - +.espressif.com
+    - +.jd.co.th
+    - +.jd.hk
+    - +.jd.id
+    - +.jd.ru
+    - +.c.mi.com
+    - +.global.market.xiaomi.com
+    - +.anker-in.com
+    - +.anker.com
+    - +.ankersolix.com
+    - +.eufy.com
+    - +.eufylife.com
+    - +.eufymake.com
+    - +.soundcore.com
     - +.dbankcloud.ru
     - +.huaweicloud-dns.net
     - +.huaweicloud-dns.org
@@ -159,22 +202,12 @@ payload:
     - +.tr-west-1.myhuaweicloud.com
     - +.us-east-1.myhuaweicloud.com
     - +.dt.dbankcloud.ru
-    - +.hk.weibo.com
-    - +.my.weibo.com
-    - +.overseas.weibo.com
-    - +.sg.weibo.com
-    - +.th.weibo.com
-    - +.tw.weibo.com
-    - +.us.weibo.com
+    - +.myip.la
     - +.tencent.co.id
     - +.tencent.com.hk
     - +.wetv.vip
     - +.wetvinfo.com
     - wetv.qq.com
-    - +.tencentgames.com
-    - +.levelinfinite.com
-    - +.nikke-en.com
-    - +.webnovel.com
     - +.intltencentcos.com
     - +.ap-hongkong.myqcloud.com
     - +.ap-singapore.myqcloud.com
@@ -238,10 +271,29 @@ payload:
     - +.ger.file.myqcloud.com
     - +.rumt-sg.com
     - +.rumt-us.com
+    - +.tencentgames.com
+    - +.levelinfinite.com
+    - +.nikke-en.com
+    - +.webnovel.com
     - +.htrace.wetvinfo.com
-    - +.rednote.com
-    - +.rednote.com.my
-    - +.rednotecdn.com
+    - +.ctrip.co.id
+    - +.ctrip.co.kr
+    - +.ctrip.co.th
+    - +.ctrip.com.hk
+    - +.ctrip.my
+    - +.ctrip.sg
+    - +.ctripbuy.hk
+    - +.hhtravel.com.tw
+    - +.trip.com
+    - +.ak-p.tripcdn.com
+    - +.ak-s-cw.tripcdn.com
+    - +.ak-s.tripcdn.com
+    - +.akatest.tripcdn.com
+    - +.aw-d.tripcdn.com
+    - +.aw-p.tripcdn.com
+    - +.aw-s.tripcdn.com
+    - +.cmbi.com.hk
+    - +.cmbwinglungbank.com
     - +.alihealth.hk
     - +.ae-rus.net
     - +.aedns.ru
@@ -253,6 +305,15 @@ payload:
     - +.tmall.hk
     - +.tmall.ru
     - +.fliggy.hk
+    - +.alibabacloud.co.in
+    - +.alibabacloud.com
+    - +.alibabacloud.com.au
+    - +.alibabacloud.com.hk
+    - +.alibabacloud.com.my
+    - +.alibabacloud.com.sg
+    - +.alibabacloud.com.tw
+    - +.alibabacloudsso.com
+    - +.alicloud.com
     - +.ap-southeast-1.aliyuncs.com
     - +.cn-hongkong.aliyuncs.com
     - +.oss-ap-northeast-1.aliyuncs.com
@@ -272,117 +333,56 @@ payload:
     - +.oss-us-west-1.aliyuncs.com
     - +.youku.tv
     - +.youkuplay.com
-    - +.alibabacloud.co.in
-    - +.alibabacloud.com
-    - +.alibabacloud.com.au
-    - +.alibabacloud.com.hk
-    - +.alibabacloud.com.my
-    - +.alibabacloud.com.sg
-    - +.alibabacloud.com.tw
-    - +.alibabacloudsso.com
-    - +.alicloud.com
-    - +.byteglb.com
-    - +.byteoversea.com
-    - +.byteoversea.net
-    - +.ibytedtos.com
-    - +.ibyteimg.com
-    - bytedance.map.fastly.net
-    - +.capcut.com
-    - +.capcutcdn-us.com
-    - +.coze.com
-    - +.marscode.com
-    - +.trae.ai
-    - +.cici.com
-    - +.ciciai.com
-    - +.ciciaicdn.com
-    - +.dola.com
-    - +.bytedapm.com
-    - +.muscdn.com
-    - +.musical.ly
-    - +.tik-tokapi.com
-    - +.tiktok-minis.com
-    - +.tiktok-row.net
-    - +.tiktok.com
-    - +.tiktokcdn-eu.com
-    - +.tiktokcdn-us.com
-    - +.tiktokcdn.com
-    - +.tiktokd.net
-    - +.tiktokd.org
-    - +.tiktokeu-cdn.com
-    - +.tiktokglobalshopv.com
-    - +.tiktokminis.us
-    - +.tiktokrow-cdn.com
-    - +.tiktokshop.com
-    - +.tiktokstaticb.com
-    - +.tiktokv.com
-    - +.tiktokv.eu
-    - +.tiktokv.us
-    - +.tiktokvapp.com
-    - +.tiktokw.eu
-    - +.tiktokw.us
-    - +.ttcdn-us.com
-    - +.ttlivecdn.com
-    - +.ttoverseaus.net
-    - +.ttwstatic.com
-    - +.tiktokcdn-us.com.edgesuite.net
-    - +.tiktokcdn.com.akamaized.net
-    - +.tiktokcdn.com.edgesuite.net
-    - +.tiktokv.com.edgekey.net
-    - +.tiktokv.com.edgesuite.net
-    - p16-tiktokcdn-com.akamaized.net
-    - p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
-    - roovza-launches.appsflyersdk.com
-    - roovza.inapps.appsflyersdk.com
-    - roovza.launches.appsflyersdk.com
-    - roovza.skadsdk.appsflyersdk.com
-    - +.analytics.tiktok.com
-    - +.chinatelecomglobal.com
-    - +.chinatelecomhk.com
-    - +.ctexcel.ca
-    - +.ctexcel.com
-    - +.ctexcel.com.hk
-    - +.ctexcel.fr
-    - +.ctexcel.us
-    - +.ctrip.co.id
-    - +.ctrip.co.kr
-    - +.ctrip.co.th
-    - +.ctrip.com.hk
-    - +.ctrip.my
-    - +.ctrip.sg
-    - +.ctripbuy.hk
-    - +.hhtravel.com.tw
-    - +.trip.com
-    - +.ak-p.tripcdn.com
-    - +.ak-s-cw.tripcdn.com
-    - +.ak-s.tripcdn.com
-    - +.akatest.tripcdn.com
-    - +.aw-d.tripcdn.com
-    - +.aw-p.tripcdn.com
-    - +.aw-s.tripcdn.com
-    - +.didi-food.com
-    - +.didiaustralia.blog
-    - +.didiglobal.com
-    - +.didimobility.co.jp
-    - +.jd.co.th
-    - +.jd.hk
-    - +.jd.id
-    - +.jd.ru
-    - +.myip.la
-    - +.taptap.io
-    - +.anker-in.com
-    - +.anker.com
-    - +.ankersolix.com
-    - +.eufy.com
-    - +.eufylife.com
-    - +.eufymake.com
-    - +.soundcore.com
+    - +.ccbintl.com.hk
+    - +.ccbseoul.com
     - +.citics.com.hk
     - +.cncbinternational.com
     - +.csci.hk
-    - +.cmbi.com.hk
-    - +.cmbwinglungbank.com
+    - community.oneplus.com
+    - +.hk.weibo.com
+    - +.my.weibo.com
+    - +.overseas.weibo.com
+    - +.sg.weibo.com
+    - +.th.weibo.com
+    - +.tw.weibo.com
+    - +.us.weibo.com
+    - +.airchina.ae
+    - +.airchina.at
+    - +.airchina.ca
+    - +.airchina.ch
+    - +.airchina.co.id
+    - +.airchina.co.in
+    - +.airchina.co.th
+    - +.airchina.co.uk
+    - +.airchina.com.au
+    - +.airchina.com.br
+    - +.airchina.com.my
+    - +.airchina.com.ph
+    - +.airchina.com.tw
+    - +.airchina.de
+    - +.airchina.dk
+    - +.airchina.es
+    - +.airchina.fr
+    - +.airchina.gr
+    - +.airchina.hk
+    - +.airchina.hu
+    - +.airchina.it
+    - +.airchina.jp
+    - +.airchina.kr
+    - +.airchina.nz
+    - +.airchina.se
+    - +.airchina.sg
+    - +.airchina.us
+    - +.airchina.vn
+    - +.bilibili.tv
+    - +.biliintl.com
+    - +.dreamcast.hk
+    - upos-hz-mirrorakam.akamaized.net
+    - +.emsec.hk
     - +.kurogame-service.com
     - +.kurogame.net
     - +.kurogames.net
     - +.aki-game.net
     - +.aki-game2.net
+    - +.easebar.com
+    - +.taptap.io

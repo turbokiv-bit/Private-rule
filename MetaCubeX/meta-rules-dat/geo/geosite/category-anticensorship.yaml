@@ -5,13 +5,13 @@ payload:
     - throneproj.github.io
     - trojan-gfw.github.io
     - xtls.github.io
-    - +.2dust.link
-    - +.ahmia.fi
+    - +.wikileaks.org
+    - +.censorship.ai
     - +.akasha.world
     - +.amnezia.org
     - +.browserleaks.com
     - +.bypasscensorship.org
-    - +.censorship.ai
+    - +.wireguard.com
     - +.clashmi.app
     - +.clashparty.org
     - +.clashverge.dev
@@ -23,7 +23,7 @@ payload:
     - +.flclashx.app
     - +.flowvy.io
     - +.freenetproject.org
-    - +.fteproxy.org
+    - +.wiresock.net
     - +.geti2p.net
     - +.getoutline.org
     - +.gfw.report
@@ -63,28 +63,15 @@ payload:
     - +.uproxy.org
     - +.vpnrouter.homes
     - +.vuvuzela.io
-    - +.wgtunnel.com
+    - +.2dust.link
     - +.whonix.org
-    - +.wikileaks.org
-    - +.wireguard.com
-    - +.wiresock.net
+    - +.wgtunnel.com
+    - +.ahmia.fi
+    - +.fteproxy.org
     - +.zeronet.io
-    - +.epicbrowser.com
-    - +.getlantern.org
-    - +.lantern.io
-    - +.paskoocheh.com
-    - +.softether.org
-    - +.softether-download.com
-    - +.v2ray.com
-    - +.v2ray.cool
-    - +.v2fly.org
-    - +.opengw.net
-    - +.vpngate.jp
-    - +.vpngate.net
     - +.ceno.app
     - +.censorship.no
-    - +.citizenlab.ca
-    - +.citizenlab.org
+    - +.epicbrowser.com
     - +.applecensorship.com
     - +.freebrowser.org
     - +.freewechat.com
@@ -99,12 +86,12 @@ payload:
     - +.wikiunblocked.org
     - +.haveibeenpwned.com
     - +.pwnedpasswords.com
+    - +.getlantern.org
+    - +.lantern.io
+    - +.paskoocheh.com
+    - +.softether.org
+    - +.softether-download.com
     - +.torproject.org
-    - +.docs.rw
-    - +.log.rw
-    - +.remna.dev
-    - +.remna.st
-    - +.try.rw
     - +.ipns.co
     - +.jorropo.net
     - +.crustwebsites.net
@@ -118,11 +105,24 @@ payload:
     - +.c4rex.co
     - +.ipfs.io
     - +.ipfs.tech
-    - +.twister.net.co
-    - +.ipfs.runfission.com
-    - +.ipfs.fleek.co
-    - +.ipfs.lain.la
+    - +.citizenlab.ca
+    - +.citizenlab.org
+    - +.v2ray.com
+    - +.v2ray.cool
+    - +.try.rw
+    - +.remna.st
+    - +.remna.dev
+    - +.log.rw
+    - +.docs.rw
+    - +.v2fly.org
+    - +.opengw.net
+    - +.vpngate.jp
+    - +.vpngate.net
     - +.ipfs.eternum.io
+    - +.ipfs.lain.la
+    - +.ipfs.fleek.co
+    - +.ipfs.runfission.com
+    - +.twister.net.co
     - +.ipfs.best-practice.se
     - +.ipfs.anonymize.com
     - +.gateway.pinata.cloud
