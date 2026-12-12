@@ -3,10 +3,6 @@ payload:
     - DOMAIN,developers.facebook.com
     - DOMAIN-SUFFIX,atmeta.com
     - DOMAIN-SUFFIX,meta.com
-    - DOMAIN-SUFFIX,fbmessenger.com
-    - DOMAIN-SUFFIX,m.me
-    - DOMAIN-SUFFIX,messenger.com
-    - DOMAIN-SUFFIX,nbabot.net
     - DOMAIN-SUFFIX,llama.com
     - DOMAIN-SUFFIX,meta.ai
     - DOMAIN-SUFFIX,metaaiusercontent.com
@@ -551,6 +547,10 @@ payload:
     - DOMAIN-SUFFIX,onlineinstagram.com
     - DOMAIN-SUFFIX,web-instagram.net
     - DOMAIN-SUFFIX,wwwinstagram.com
+    - DOMAIN-SUFFIX,fbmessenger.com
+    - DOMAIN-SUFFIX,m.me
+    - DOMAIN-SUFFIX,messenger.com
+    - DOMAIN-SUFFIX,nbabot.net
     - DOMAIN-SUFFIX,analytics.facebook.com
     - DOMAIN-SUFFIX,facebookads.com
     - DOMAIN-SUFFIX,pixel.facebook.com

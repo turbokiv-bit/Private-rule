@@ -5,7 +5,7 @@ payload:
     - +.taobao
     - +.tmall
     - +.xiami.net
-    - +.aliyundrive.cloud
+    - +.ele.me
     - +.95095.com
     - +.ali-health.com
     - +.aliapp.org
@@ -28,7 +28,7 @@ payload:
     - +.alifanyi.com
     - +.aligenie.com
     - +.alihealth.cn
-    - +.whalecloud.com
+    - +.youkuhonor.com
     - +.alihive.com
     - +.aliimg.com
     - +.alikmd.com
@@ -41,7 +41,7 @@ payload:
     - +.alipay-eco.com
     - +.alipay.cn
     - +.alipay.com
-    - +.uyunad.com
+    - +.youku.com
     - +.alipaydns.com
     - +.alipaylog.com
     - +.alipayobjects.com
@@ -169,7 +169,7 @@ payload:
     - +.xiami.com
     - +.xiami.fm
     - +.damai.cn
-    - +.umtrack.com
+    - +.ykimg.com
     - +.88cha.com
     - +.wdjimg.com
     - +.25pp.com
@@ -180,10 +180,10 @@ payload:
     - +.kaolacdn.com
     - +.lydaas.cn
     - +.lydaas.com
-    - +.umsns.com
+    - +.tudou.com
     - +.lydaas.net
     - +.lydass.cn
-    - +.umengcloud.com
+    - +.soku.com
     - +.lydass.net
     - +.9game.cn
     - +.aligames.com
@@ -232,6 +232,13 @@ payload:
     - +.kunlunwe.com
     - +.mxhichina.com
     - +.myalicdn.com
+    - +.kumiao.com
+    - +.9xsecndns.cn
+    - +.whalecloud.com
+    - +.uyunad.com
+    - +.umtrack.com
+    - +.umsns.com
+    - +.umengcloud.com
     - +.umeng.com
     - +.shujupie.com
     - +.puata.info
@@ -246,13 +253,23 @@ payload:
     - +.open-uc.cn
     - +.sqreader.com
     - +.shuqireader.com
+    - +.alicloudccp.com
+    - +.alipan.com
+    - +.aliyundrive.cloud
+    - +.aliyundrive.com
+    - +.aliyundrive.net
     - +.shuqiread.com
-    - +.shuqiapi.com
-    - +.shuqi.com
-    - +.newstjk.com
-    - +.ishuqi.com
-    - +.aliwx.net
-    - +.11222.cn
+    - +.a-map.cn
+    - +.a-map.co
+    - +.a-map.link
+    - +.a-map.vip
+    - +.acloudrender.com
+    - +.amap.com
+    - +.amap.net
+    - +.amapauto.com
+    - +.anav.com
+    - +.autonavi.com
+    - +.gaode.com
     - +.56xiniao.com
     - +.cainiao-inc.com
     - +.cainiao.com
@@ -261,7 +278,7 @@ payload:
     - +.dianwoda.cn
     - +.dianwoda.com
     - +.guoguo-app.com
-    - +.gaode.com
+    - +.shuqiapi.com
     - +.ddurl.to
     - +.dingding.xin
     - +.dingstore.cn
@@ -273,8 +290,11 @@ payload:
     - +.laiwang.com
     - +.lwurl.to
     - +.ztna-dingtalk.com
+    - +.teambition.com
+    - +.teambition.net
+    - +.teambitionapis.com
     - +.doservice.com
-    - +.ele.me
+    - +.wandoujia.com
     - +.ele.to
     - +.eleme.cn
     - +.eleme.io
@@ -282,35 +302,16 @@ payload:
     - +.elemecdn.com
     - +.elenet.me
     - +.fengniaojipei.net
-    - +.teambition.com
-    - +.teambition.net
-    - +.teambitionapis.com
-    - +.9xsecndns.cn
-    - +.kumiao.com
-    - +.soku.com
-    - +.tudou.com
-    - +.ykimg.com
-    - +.youku.com
-    - +.youkuhonor.com
-    - +.alicloudccp.com
-    - +.alipan.com
-    - +.wandoujia.com
-    - +.aliyundrive.com
-    - +.aliyundrive.net
-    - +.autonavi.com
-    - +.a-map.cn
-    - +.a-map.co
-    - +.a-map.link
-    - +.a-map.vip
-    - +.acloudrender.com
-    - +.amap.com
-    - +.amap.net
-    - +.amapauto.com
-    - +.anav.com
+    - +.11222.cn
+    - +.aliwx.net
+    - +.ishuqi.com
+    - +.newstjk.com
+    - +.shuqi.com
     - +.cn-shanghai.aliyuncs.com
     - +.oss-cn-guangzhou.aliyuncs.com
     - +.registry.aliyuncs.com
     - +.oss-enet.aliyuncs.com
+    - +.aliwx.com.cn
     - +.oss-cn-zhangjiakou.aliyuncs.com
     - +.oss-cn-wulanchabu.aliyuncs.com
     - +.oss-cn-shenzhen.aliyuncs.com
@@ -318,7 +319,6 @@ payload:
     - +.oss-cn-qingdao.aliyuncs.com
     - +.oss-cn-nanjing.aliyuncs.com
     - +.oss-cn-huhehaote.aliyuncs.com
-    - +.aliwx.com.cn
     - +.oss-cn-heyuan.aliyuncs.com
     - +.cainiao.com.cn
     - +.oss-cn-beijing.aliyuncs.com
@@ -410,38 +410,15 @@ payload:
     - +.baichuan-sdk.alicdn.com
     - +.nbsdk-baichuan.alicdn.com
     - +.tce.alicdn.com
-    - +.v6-adashx.ut.cainiao.com
-    - +.adashx.ut.ele.me
-    - +.h-adashx.ut.ele.me
-    - +.v6-adashx.ut.ele.me
-    - +.youku.tv
-    - +.youkuplay.com
-    - +.ad.api.3g.youku.com
-    - +.ad.api.mobile.youku.com
-    - +.ad.mobile.youku.com
-    - +.adashx.ut.youku.com
-    - +.atm.youku.com
-    - +.e.stat.ykimg.com
-    - +.ems.youku.com
-    - +.guanggaoad.youku.com
-    - +.h-adashx.ut.youku.com
-    - +.lstat.youku.com
-    - +.mobilemsg.youku.com
-    - +.msg.youku.com
-    - +.p-log.ykimg.com
-    - +.passport-log.youku.com
-    - +.pl.youku.com
-    - +.s-adashx.ut.youku.com
-    - +.stat.youku.com
-    - +.statis.api.3g.youku.com
-    - +.v6-adashx.ut.youku.com
-    - +.yk-ssp.ad.youku.com
-    - +.ykad-data.youku.com
     - +.adashx.ut.amap.com
     - +.dualstack-logs.amap.com
     - +.logs.amap.com
     - +.optimus-ads.amap.com
     - +.v6-adashx.ut.amap.com
+    - +.v6-adashx.ut.cainiao.com
+    - +.adashx.ut.ele.me
+    - +.h-adashx.ut.ele.me
+    - +.v6-adashx.ut.ele.me
     - +.shuqistat.com
     - +.ads.uc.cn
     - +.adslot.uc.cn
@@ -467,3 +444,26 @@ payload:
     - +.utoken.umeng.com
     - +.w.cnzz.com
     - +.z.gds.cnzz.com
+    - +.youku.tv
+    - +.youkuplay.com
+    - +.ad.api.3g.youku.com
+    - +.ad.api.mobile.youku.com
+    - +.ad.mobile.youku.com
+    - +.adashx.ut.youku.com
+    - +.atm.youku.com
+    - +.e.stat.ykimg.com
+    - +.ems.youku.com
+    - +.guanggaoad.youku.com
+    - +.h-adashx.ut.youku.com
+    - +.lstat.youku.com
+    - +.mobilemsg.youku.com
+    - +.msg.youku.com
+    - +.p-log.ykimg.com
+    - +.passport-log.youku.com
+    - +.pl.youku.com
+    - +.s-adashx.ut.youku.com
+    - +.stat.youku.com
+    - +.statis.api.3g.youku.com
+    - +.v6-adashx.ut.youku.com
+    - +.yk-ssp.ad.youku.com
+    - +.ykad-data.youku.com
