@@ -1,6 +1,8 @@
 payload:
     - +.ir
     - +.xn--mgba3a4f16a
+    - +.bt-broker.com
+    - +.iraneconomist.com
     - +.loxblog.com
     - +.niniweblog.com
     - +.rozblog.com
@@ -28,24 +30,68 @@ payload:
     - +.bimeonline.com
     - +.novininsurance.com
     - +.sinainsurance.com
-    - +.digi-kala.com
-    - +.janebi.com
-    - +.sheypoor.com
-    - +.torob.com
-    - +.digikala.com
-    - +.digikalabusiness.com
-    - +.digikalajet.com
-    - +.digistyle.com
-    - +.divar.cloud
-    - +.divarcdn.com
-    - +.bale.ai
-    - +.eitaa.com
-    - +.gap.im
-    - +.gaplication.com
-    - +.niniban.com
-    - +.ninisite.com
-    - +.virasty.com
+    - +.cinematicket.org
+    - +.melodify.app
+    - +.melodify.pw
+    - +.telewebion.net
+    - +.aparat.com
+    - +.aparatkids.com
+    - +.aparatsport.com
+    - +.filimo.com
+    - +.filimo.school
+    - +.vandar.app
+    - +.behpardakht.com
+    - +.bitbarg.me
+    - +.mydigipay.com
+    - +.asanpardakht.net
+    - +.zarinpal.com
+    - +.asanpardakht.com
+    - +.vandar.io
+    - +.weswap.digital
+    - +.flightio.com
+    - +.mrbilit.com
+    - +.tap30.services
+    - +.tap33.me
+    - +.tapsi.cab
+    - +.faradars.org
+    - +.maktabkhooneh.org
+    - +.newdars.com
+    - +.toplearn.com
+    - +.melotar.com
+    - +.iranlms.org
+    - +.webinarplus.online
+    - +.quera.org
+    - +.asriran.com
+    - +.eghtesadnews.com
+    - +.fararu.com
+    - +.hawzahnews.com
+    - +.danabroker.com
+    - +.mehrnews.com
+    - +.parsine.com
+    - +.qodsna.com
+    - +.saat24.com
+    - +.sobhanehonline.com
+    - +.tasnimnews.com
+    - +.tejaratnews.com
+    - +.7sobh.com
+    - +.abrarnews.com
+    - +.donya-e-eqtesad.com
+    - +.ebtekarnews.com
+    - +.ettelaat.com
+    - +.financialtribune.com
+    - +.iran-newspaper.com
+    - +.khabarvarzeshi.com
+    - +.khorasannews.com
+    - +.resalat-news.com
+    - +.tehrantimes.com
+    - +.adivery.com
+    - +.snapptrip.com
+    - +.kaprila.com
+    - +.najva.com
+    - +.sabavision.com
+    - +.yektanet.com
     - +.mellatbroker.com
+    - +.emofid.com
     - +.talarebourse.com
     - +.arman-ati.com
     - +.maskanbourse.com
@@ -53,9 +99,8 @@ payload:
     - +.bahmanbroker.com
     - +.bkisecurities.com
     - +.bmibourse.com
-    - +.bt-broker.com
-    - +.danabroker.com
-    - +.emofid.com
+    - +.blogfa.com
+    - +.blogsky.com
     - +.mofidonline.com
     - +.etminansahm.com
     - +.hafezbourse.com
@@ -80,40 +125,23 @@ payload:
     - +.ramzinex.com
     - +.tabdeal.org
     - +.tetherland.com
-    - +.asriran.com
-    - +.eghtesadnews.com
-    - +.ipnumberia.com
-    - +.fararu.com
-    - +.hawzahnews.com
-    - +.iraneconomist.com
-    - +.mehrnews.com
-    - +.parsine.com
-    - +.qodsna.com
-    - +.saat24.com
-    - +.sobhanehonline.com
-    - +.tasnimnews.com
-    - +.tejaratnews.com
-    - +.7sobh.com
-    - +.abrarnews.com
-    - +.donya-e-eqtesad.com
-    - +.ebtekarnews.com
-    - +.ettelaat.com
-    - +.financialtribune.com
-    - +.iran-newspaper.com
-    - +.khabarvarzeshi.com
-    - +.khorasannews.com
-    - +.resalat-news.com
-    - +.tehrantimes.com
+    - +.snapproom.com
+    - +.agrieng.org
+    - +.bale.ai
+    - +.eitaa.com
+    - +.gap.im
+    - +.gaplication.com
+    - +.niniban.com
+    - +.ninisite.com
+    - +.virasty.com
     - +.abrha.net
     - +.afranet.com
-    - +.quera.org
     - +.arvancloud.com
+    - +.arzex.io
     - +.cafebazaar.org
     - +.datisnetwork.com
     - +.farsroid.com
-    - +.blogfa.com
-    - +.blogsky.com
-    - +.arzex.io
+    - +.ipnumberia.com
     - +.iranmobile.org
     - +.iranserver.com
     - +.mihanwebhost.com
@@ -130,53 +158,26 @@ payload:
     - +.softgozar.com
     - +.yasdl.com
     - +.zhaket.com
-    - +.adivery.com
-    - +.kaprila.com
-    - +.najva.com
-    - +.sabavision.com
-    - +.yektanet.com
     - +.agri-bank.com
     - +.ansarbank.com
     - +.blubank.com
     - +.hibank24.com
     - +.parsian-bank.com
     - +.sb24.com
-    - +.faradars.org
-    - +.maktabkhooneh.org
-    - +.newdars.com
-    - +.toplearn.com
-    - +.melotar.com
-    - +.iranlms.org
-    - +.webinarplus.online
-    - +.vandar.app
-    - +.behpardakht.com
-    - +.bitbarg.me
-    - +.mydigipay.com
-    - +.asanpardakht.net
-    - +.zarinpal.com
-    - +.asanpardakht.com
-    - +.vandar.io
-    - +.weswap.digital
-    - +.snapptrip.com
-    - +.agrieng.org
-    - +.snapproom.com
-    - +.cinematicket.org
-    - +.melodify.app
-    - +.melodify.pw
-    - +.telewebion.net
-    - +.aparat.com
-    - +.aparatkids.com
-    - +.aparatsport.com
-    - +.filimo.com
-    - +.filimo.school
     - +.sanjesh.org
     - +.sharif.edu
     - +.srttu.edu
-    - +.flightio.com
-    - +.mrbilit.com
-    - +.tap30.services
-    - +.tap33.me
-    - +.tapsi.cab
+    - +.snappfood.dev
+    - +.digi-kala.com
+    - +.janebi.com
+    - +.sheypoor.com
+    - +.torob.com
+    - +.digikala.com
+    - +.digikalabusiness.com
+    - +.digikalajet.com
+    - +.digistyle.com
+    - +.divar.cloud
+    - +.divarcdn.com
     - +.cdnsnapptrip.com
     - +.snapp-box.com
     - +.snapp.cab
@@ -188,4 +189,3 @@ payload:
     - +.snapp.taxi
     - +.snapp.tech
     - +.snappcloud.io
-    - +.snappfood.dev
