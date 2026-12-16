@@ -1,43 +1,8 @@
 payload:
-    - +.jetlogistic.com
-    - +.yto-jsd.com
+    - +.jtfulfillment.cn
+    - +.800bestapi.cn
     - +.mykuaidi.com
     - +.uce.cn
-    - +.bestincapi.com
-    - +.qianyierp.com
-    - +.800best.com
-    - +.youyiwms.com
-    - +.800best.net
-    - +.800bestapi.cn
-    - +.800bestapi.com
-    - +.800bestapp.cn
-    - +.800bestapp.com
-    - +.baishinetwork.com
-    - +.best-inc.com
-    - +.bestcrossborder.com
-    - +.bestdataclub.com
-    - +.bestincapi.cn
-    - +.jtg2g.com
-    - +.bestincapp.com
-    - +.56laile.com
-    - +.linliyz.com
-    - +.qiancangwms.com
-    - +.bestincapp.cn
-    - +.t1tms.com
-    - +.t8tms.com
-    - +.t9tms.com
-    - +.tnettms.com
-    - +.wangniuwms.com
-    - +.xinyuanfin.com
-    - +.youyierp.com
-    - +.youyitms.com
-    - +.guoocang.com
-    - +.sto-express.cn
-    - +.sto-express.com
-    - +.sto.cn
-    - +.stointl.com
-    - +.stosolution.com
-    - +.ztoyh.com
     - +.ydsys.cn
     - +.yundaex.cn
     - +.yundaex.com
@@ -47,6 +12,34 @@ payload:
     - +.yundaltl.com
     - +.udalogistic.com
     - +.udalogistic.cn
+    - +.bestincapi.com
+    - +.qianyierp.com
+    - +.800best.com
+    - +.youyiwms.com
+    - +.800best.net
+    - +.jtfulfillment.com
+    - +.800bestapi.com
+    - +.800bestapp.cn
+    - +.800bestapp.com
+    - +.baishinetwork.com
+    - +.best-inc.com
+    - +.bestcrossborder.com
+    - +.bestdataclub.com
+    - +.bestincapi.cn
+    - +.800best.cn
+    - +.bestincapp.com
+    - +.56laile.com
+    - +.linliyz.com
+    - +.qiancangwms.com
+    - +.guoocang.com
+    - +.t1tms.com
+    - +.t8tms.com
+    - +.t9tms.com
+    - +.tnettms.com
+    - +.wangniuwms.com
+    - +.xinyuanfin.com
+    - +.youyierp.com
+    - +.youyitms.com
     - +.56xiniao.com
     - +.cainiao-inc.com
     - +.cainiao.com
@@ -55,18 +48,38 @@ payload:
     - +.dianwoda.cn
     - +.dianwoda.com
     - +.guoguo-app.com
-    - +.ztogroup.com
     - +.deppon.com
     - +.dpma.cc
-    - +.ztoglobal.com
     - +.fcbox.com
     - +.fcboxmall.com
+    - +.ytokj.cn
+    - +.sto-express.cn
+    - +.sto-express.com
+    - +.sto.cn
+    - +.stointl.com
+    - +.stosolution.com
+    - +.ytokj.net
+    - +.ytoholding.com
+    - +.ytoexpress.com
+    - +.ztoapp.com
+    - +.izto.com
+    - +.tuxi.com
+    - +.zt-express.com
+    - +.zto.cn
+    - +.zto.com
+    - +.zto.net
+    - +.95311.com
+    - +.ztoglobal.com
+    - +.ztogroup.com
+    - +.ztoyh.com
+    - +.ytoluohan.cn
+    - +.ytocargo.com
     - +.upfos.cn
     - +.upfos.com
     - +.jtexpress.com
-    - +.jtfulfillment.cn
-    - +.jtfulfillment.com
-    - +.jtjms-ae.com
+    - +.bestincapp.cn
+    - +.kuaidi.com
+    - +.sf-airlines.com
     - +.jtjms-br.com
     - +.jtjms-eg.com
     - +.jtjms-mx.com
@@ -77,12 +90,12 @@ payload:
     - +.crscm.com
     - +.jet-ego.com
     - +.jet-logistics.com
-    - +.95311.com
-    - +.800best.cn
-    - +.kuaidi.com
-    - +.zto.net
-    - +.zto.com
-    - +.zto.cn
+    - +.jetlogistic.com
+    - +.jtg2g.com
+    - +.jtexpress.top
+    - +.yto56test.com
+    - +.ytoluohan.com
+    - +.ytoluohan.net
     - +.ckd.im
     - +.kd100.com
     - +.kuaidi100.com
@@ -90,7 +103,7 @@ payload:
     - +.sf-financial.com
     - +.sf.cn
     - +.rongechain.com
-    - +.sf-airlines.com
+    - +.jtjms-ae.com
     - +.sf-cityrush.com
     - +.sf-express.com
     - +.ibobscs.com
@@ -101,9 +114,9 @@ payload:
     - +.sfbuy.com
     - +.sfcar.hk
     - +.sffix.cn
-    - +.zt-express.com
+    - +.yto.xin
     - +.yt0.cc
-    - +.jtexpress.top
+    - +.yto-jsd.com
     - +.kjwugx.com
     - +.mamayz.cn
     - +.mamayz.com
@@ -125,37 +138,24 @@ payload:
     - +.ytoluohan.xin
     - +.yto.top
     - +.yto.vip
-    - +.yto.xin
-    - +.ytoluohan.net
-    - +.ytoluohan.com
-    - +.yto56test.com
-    - +.ytocargo.com
-    - +.ytoluohan.cn
-    - +.ytoexpress.com
-    - +.ytoholding.com
-    - +.ytokj.net
-    - +.ytokj.cn
-    - +.tuxi.com
-    - +.izto.com
-    - +.ztoapp.com
+    - +.nellit.net.cn
+    - +.bxexpress.com.cn
+    - +.jnt-express.com.cn
+    - +.jtexpress.com.cn
+    - +.mlzt.com.cn
+    - +.izto.com.cn
+    - +.sto-express.com.cn
+    - +.deppon.com.cn
     - +.sf-tech.com.cn
+    - +.cainiao.com.cn
+    - +.ytojg.com.cn
+    - +.800best.com.cn
+    - +.ytokj.com.cn
+    - +.ytokj.net.cn
     - +.ytocargo.com.cn
     - +.yto56.net.cn
     - +.yto56.com.cn
     - +.yto.net.cn
     - +.nellit.org.cn
     - +.nellit.com.cn
-    - +.ytojg.com.cn
-    - +.ytokj.net.cn
-    - +.ytokj.com.cn
-    - +.jnt-express.com.cn
-    - +.nellit.net.cn
-    - +.bxexpress.com.cn
-    - +.jtexpress.com.cn
-    - +.800best.com.cn
-    - +.deppon.com.cn
-    - +.cainiao.com.cn
-    - +.sto-express.com.cn
-    - +.izto.com.cn
-    - +.mlzt.com.cn
     - +.v6-adashx.ut.cainiao.com

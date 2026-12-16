@@ -1,23 +1,18 @@
 payload:
-    - sentry.iptv.rt.ru
-    - +.applicationinsights.io
-    - +.applicationinsights.net
-    - +.aria.ms
-    - +.data.microsoft.com
-    - +.telemetry.microsoft.com
-    - +.nelreports.net
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - dc.services.visualstudio.com
-    - rt.services.visualstudio.com
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com
-    - +.in.applicationinsights.azure.com
-    - dc.applicationinsights.azure.com
-    - live.applicationinsights.azure.com
+    - crashlyticsreports-pa.googleapis.com
+    - firebase-settings.crashlytics.com
+    - firebaselogging-pa.googleapis.com
+    - firebaselogging.googleapis.com
+    - update.crashlytics.com
+    - sentry.mindbox.ru
+    - sentry.popmechanic.ru
+    - +.adobestats.io
     - sentry.hetzner.company
+    - +.analytics.vpc.duolingo.com
+    - +.metrics.duolingo.com
+    - incoming.telemetry.mozilla.org
+    - incoming-telemetry.thunderbird.net
+    - sentry.iptv.rt.ru
     - +.appmetrica.yandex.com
     - +.appmetrica.yandex.net
     - +.appmetrica.yandex.ru
@@ -36,9 +31,23 @@ payload:
     - mc.yandex.com
     - mc.yandex.net
     - mc.yango.com
-    - +.analytics.vpc.duolingo.com
-    - +.metrics.duolingo.com
-    - +.adobestats.io
+    - +.applicationinsights.io
+    - +.applicationinsights.net
+    - +.aria.ms
+    - +.data.microsoft.com
+    - +.telemetry.microsoft.com
+    - +.nelreports.net
+    - +.in.applicationinsights.azure.com
+    - dc.applicationinsights.azure.com
+    - live.applicationinsights.azure.com
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - dc.services.visualstudio.com
+    - rt.services.visualstudio.com
+    - +.browser.events.data.msn.cn
+    - +.browser.events.data.msn.com
     - +.apptracer.ru
     - +.metrics.viqeo.tv
     - sentry-ng.g.smailru.net
@@ -53,12 +62,3 @@ payload:
     - stats.telega.info
     - +.log.dzen.ru
     - stats.vk-portal.net
-    - incoming.telemetry.mozilla.org
-    - incoming-telemetry.thunderbird.net
-    - sentry.mindbox.ru
-    - sentry.popmechanic.ru
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - firebaselogging-pa.googleapis.com
-    - firebaselogging.googleapis.com
-    - update.crashlytics.com

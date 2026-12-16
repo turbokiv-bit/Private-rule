@@ -77,6 +77,11 @@ payload:
     - +.srtcdn.net
     - +.cdn77.com
     - +.cdn77.org
+    - +.imgix.com
+    - +.imgix.net
+    - +.quantil.com
+    - +.stackpath.com
+    - +.stackpath.dev
     - +.argotunnel.com
     - +.browser.run
     - +.cfargotunnel.com
@@ -141,8 +146,6 @@ payload:
     - +.fastlydns.net
     - +.fastlylabs.com
     - +.fastlylb.net
-    - +.imgix.com
-    - +.imgix.net
     - +.esm.run
     - +.jsdelivr.com
     - +.jsdelivr.net
@@ -154,11 +157,8 @@ payload:
     - +.llnw.net
     - +.llnwd.net
     - +.llnwi.net
-    - +.quantil.com
     - +.pagecdn.com
     - +.pagecdn.io
-    - +.stackpath.com
-    - +.stackpath.dev
     - +.vrcdn.cloud
     - +.vrcdn.live
     - +.vrcdn.video
