@@ -3,6 +3,8 @@
   "rules": [
     {
       "domain": [
+        "cdn.globalsigncdn.com.cdn.cloudflare.net",
+        "crl.globalsign.net",
         "certs-lb.apple.com.akadns.net",
         "certs.apple.com",
         "crl-lb.apple.com.akadns.net",
@@ -12,8 +14,6 @@
         "valid.apple.com",
         "valid.origin-apple.com.akadns.net",
         "www.entrust.cn",
-        "cdn.globalsigncdn.com.cdn.cloudflare.net",
-        "crl.globalsign.net",
         "pki-goog.l.google.com",
         "c.pki.goog",
         "i.pki.goog",
@@ -23,13 +23,13 @@
         "ocsp.pki.goog"
       ],
       "domain_suffix": [
+        "dcocsp.cn",
+        "digicert.cn",
         "alphassl.com",
         "easy-signing.com",
         "globalsign.cn",
         "globalsign.com",
         "globalsigncdn.com",
-        "dcocsp.cn",
-        "digicert.cn",
         "oemssl.cn",
         "oemssl.cn.cdn.cloudflare.net",
         "sectigochina.com",
