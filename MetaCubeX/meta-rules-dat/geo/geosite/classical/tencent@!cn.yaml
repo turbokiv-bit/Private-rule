@@ -5,6 +5,7 @@ payload:
     - DOMAIN-SUFFIX,wetvinfo.com
     - DOMAIN,wetv.qq.com
     - DOMAIN-SUFFIX,htrace.wetvinfo.com
+    - DOMAIN-SUFFIX,webnovel.com
     - DOMAIN-SUFFIX,intltencentcos.com
     - DOMAIN-SUFFIX,ap-hongkong.myqcloud.com
     - DOMAIN-SUFFIX,ap-singapore.myqcloud.com
@@ -71,4 +72,3 @@ payload:
     - DOMAIN-SUFFIX,tencentgames.com
     - DOMAIN-SUFFIX,levelinfinite.com
     - DOMAIN-SUFFIX,nikke-en.com
-    - DOMAIN-SUFFIX,webnovel.com

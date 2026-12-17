@@ -5,6 +5,7 @@ payload:
     - +.wetvinfo.com
     - wetv.qq.com
     - +.htrace.wetvinfo.com
+    - +.webnovel.com
     - +.intltencentcos.com
     - +.ap-hongkong.myqcloud.com
     - +.ap-singapore.myqcloud.com
@@ -71,4 +72,3 @@ payload:
     - +.tencentgames.com
     - +.levelinfinite.com
     - +.nikke-en.com
-    - +.webnovel.com

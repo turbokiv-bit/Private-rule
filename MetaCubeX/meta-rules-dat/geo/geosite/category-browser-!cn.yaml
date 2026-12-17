@@ -7,7 +7,7 @@ payload:
     - +.basilisk-browser.org
     - +.brave.com
     - +.bromite.org
-    - +.torproject.org
+    - +.censorship.no
     - +.cromite.org
     - +.decentr.net
     - +.dothq.org
@@ -24,8 +24,6 @@ payload:
     - +.vivaldi.com
     - +.waterfox.net
     - +.zen-browser.app
-    - +.ceno.app
-    - +.censorship.no
     - +.epicbrowser.com
     - +.extendfirefox.com
     - +.firefox-portal-detection.com
@@ -35,4 +33,6 @@ payload:
     - +.firefoxusercontent.com
     - +.librewolf.dev
     - +.librewolf.net
+    - +.torproject.org
+    - +.ceno.app
     - +.browser.kagi.com
