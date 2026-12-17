@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "fastme.ir",
         "s.qnid.cc",
         "gisho.work",
@@ -599,6 +598,7 @@
         "ookla.opticaltel.com",
         "ookla.pvu.as6453.net",
         "ookla.pye.as6453.net",
+        "ookla.scaleblade.com",
         "ookla.slimnet.com.br",
         "ookla.snt.utwente.nl",
         "ookla.svw.as6453.net",
@@ -1896,6 +1896,7 @@
         "speedtest.respawnhost.com",
         "speedtest.rtm.t-mobile.nl",
         "speedtest.samparkinfo.com",
+        "speedtest.securing365.com",
         "speedtest.sesfiber.com.br",
         "speedtest.sg.aixxycode.id",
         "speedtest.sinetonline.net",
@@ -2258,6 +2259,7 @@
         "spdtest.omegatelecom.net.br",
         "speed.kansas.smishcraft.com",
         "speed.lax-1.serverforge.org",
+        "speednetbc.brsserver.com.br",
         "speedtest-asiago.wifiweb.it",
         "speedtest-bne0.encoo.com.au",
         "speedtest-ist1.netlojik.com",
@@ -3462,7 +3464,6 @@
         "secretspeedsterserver2364.cpe.nj.crnrstn.comcast.net"
       ],
       "domain_suffix": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "fast.com",
         "nperf.net",
         "wifiman.me",
