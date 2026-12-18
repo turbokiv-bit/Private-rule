@@ -32,14 +32,19 @@ payload:
     - +.zhimg.com
     - +.laiyagushi.com
     - +.vzuu.com
+    - +.jike.city
+    - +.jikecdn.com
+    - +.okjike.com
+    - +.okjk.co
+    - +.ruguoapp.com
     - +.coolapk.com
     - +.coolapkmarket.com
     - +.coolapkmarket.net
-    - +.gracg.com
-    - +.procg.cn
     - +.douban.com
     - +.douban.fm
     - +.doubanio.com
+    - +.gracg.com
+    - +.procg.cn
     - +.hupu.com
     - +.hupucdn.com
     - +.shihuo.cn
@@ -47,11 +52,6 @@ payload:
     - +.ivwen.com
     - +.meipian.cn
     - +.meipian.me
-    - +.jike.city
-    - +.jikecdn.com
-    - +.okjike.com
-    - +.okjk.co
-    - +.ruguoapp.com
     - +.tieba.baidu.com
     - +.hoopchina.com.cn
     - +.crash2.zhihu.com
