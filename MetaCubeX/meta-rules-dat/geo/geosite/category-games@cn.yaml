@@ -1,6 +1,7 @@
 payload:
-    - +.yostar.cn
+    - gog.qtlglb.com
     - +.xboxlive.cn
+    - +.yostar.cn
     - +.legendofzelda.cn
     - +.legendofzelda.com.cn
     - +.miitomo.com.cn
@@ -35,4 +36,3 @@ payload:
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
     - +.bluearchive-cn.com
-    - gog.qtlglb.com

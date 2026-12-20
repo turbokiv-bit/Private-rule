@@ -1,4 +1,7 @@
 payload:
+    - +.shanghaidisneyresort.com
+    - amp-api.podcasts.apple.com
+    - podcasts.apple.com
     - +.apple-itunes.cn
     - +.itunes-apple.cn
     - +.itunesapple.cn
@@ -53,9 +56,9 @@ payload:
     - itunes.apple.com
     - itunesconnect.apple.com
     - osxapps.itunes.g.aaplimg.com
-    - +.shanghaidisneyresort.com
-    - +.yostar.cn
+    - gog.qtlglb.com
     - +.xboxlive.cn
+    - +.yostar.cn
     - +.legendofzelda.cn
     - +.legendofzelda.com.cn
     - +.miitomo.com.cn
@@ -90,7 +93,8 @@ payload:
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
     - +.bluearchive-cn.com
-    - gog.qtlglb.com
+    - +.amazonprimevideo.cn
+    - +.amazonprimevideo.com.cn
     - amp-api-edge.media.apple.com
     - amp-api-edge.music.apple.com
     - amp-api.music.apple.com
@@ -99,8 +103,4 @@ payload:
     - musicstatus.music.apple.com
     - play.music.apple.com
     - speedysub.music.apple.com
-    - +.amazonprimevideo.cn
-    - +.amazonprimevideo.com.cn
     - +.ggpht.cn
-    - amp-api.podcasts.apple.com
-    - podcasts.apple.com
