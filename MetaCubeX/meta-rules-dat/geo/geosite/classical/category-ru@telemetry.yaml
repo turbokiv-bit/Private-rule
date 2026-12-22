@@ -18,10 +18,15 @@ payload:
     - DOMAIN,mc.yandex.net
     - DOMAIN,mc.yango.com
     - DOMAIN-SUFFIX,clickstream.sberbank.ru
+    - DOMAIN,analytics-stage.wildberries.ru
+    - DOMAIN,analytics.wildberries.ru
+    - DOMAIN,marketplace-sentry.wb.ru
+    - DOMAIN,sentry.wb.ru
+    - DOMAIN,web-analytics.wildberries.ru
+    - DOMAIN,stats.avito.ru
+    - DOMAIN,sentry.ozon.ru
     - DOMAIN,metrika.kontur.ru
     - DOMAIN,sentry.kontur.host
-    - DOMAIN,sentry.mindbox.ru
-    - DOMAIN,sentry.popmechanic.ru
     - DOMAIN-SUFFIX,apptracer.ru
     - DOMAIN-SUFFIX,metrics.viqeo.tv
     - DOMAIN,sentry-ng.g.smailru.net
@@ -41,12 +46,7 @@ payload:
     - DOMAIN,sentry.sberauto.com
     - DOMAIN,tracing-http.megamarket.tech
     - DOMAIN-SUFFIX,clickstream.sberbank.ru
-    - DOMAIN,stats.avito.ru
-    - DOMAIN,sentry.ozon.ru
-    - DOMAIN,analytics-stage.wildberries.ru
-    - DOMAIN,analytics.wildberries.ru
-    - DOMAIN,marketplace-sentry.wb.ru
-    - DOMAIN,sentry.wb.ru
-    - DOMAIN,web-analytics.wildberries.ru
-    - DOMAIN,sentry.iptv.rt.ru
     - DOMAIN,sentry.x5.ru
+    - DOMAIN,sentry.iptv.rt.ru
+    - DOMAIN,sentry.mindbox.ru
+    - DOMAIN,sentry.popmechanic.ru
