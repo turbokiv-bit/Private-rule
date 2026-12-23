@@ -2,6 +2,7 @@ payload:
     - amp.akamaized.net
     - +.lfai.foundation
     - +.linuxfoundation.org
+    - +.linux.org
     - +.openjsf.org
     - +.amp.dev
     - +.ampproject.com
@@ -14,5 +15,4 @@ payload:
     - +.mochajs.org
     - +.nodejs.org
     - +.kernel.org
-    - +.linux.org
     - cdn.ampproject.org

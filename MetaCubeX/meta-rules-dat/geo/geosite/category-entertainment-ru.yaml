@@ -2,7 +2,7 @@ payload:
     - kp-config-smart-tv.akamaized.net
     - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
     - +.promodj.com
-    - +.kinopoisk.ru
+    - +.volna.top
     - +.kinescopecdn.net
     - +.trbcdn.net
     - +.kinorium.com
@@ -11,15 +11,16 @@ payload:
     - +.beeline.tv
     - +.ivi.ru
     - +.ivi.tv
-    - +.ivicdn.tv
+    - +.kinopoisk.ru
     - +.premier.one
     - +.smotreshka.tv
     - +.start.ru
     - +.tvigle.ru
     - +.viju.ru
     - +.cdnvideohub.com
-    - +.rutube.sport
     - +.cdnvideo.ru
+    - +.ivicdn.tv
+    - +.rutube.sport
     - +.rtbcdn.ru
     - +.okkoapi.tv
     - +.playfamily.ru

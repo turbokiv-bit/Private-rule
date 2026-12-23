@@ -1,6 +1,6 @@
 payload:
-    - +.bluearchive-cn.com
-    - gog.qtlglb.com
+    - +.leagueoflegends.cn
+    - +.lpl.com.cn
     - +.steamserver.net
     - +.steamusercontent.com
     - +.csgo.com.cn
@@ -21,6 +21,9 @@ payload:
     - +.steamchina.com
     - +.gstore.val.manlaxy.com
     - +.xboxlive.cn
+    - +.yostar.cn
+    - +.bluearchive-cn.com
+    - gog.qtlglb.com
     - +.legendofzelda.cn
     - +.legendofzelda.com.cn
     - +.miitomo.com.cn
@@ -33,6 +36,3 @@ payload:
     - +.mariokart.cn
     - +.mariokart.com.cn
     - +.supermariobros.com.cn
-    - +.yostar.cn
-    - +.leagueoflegends.cn
-    - +.lpl.com.cn
