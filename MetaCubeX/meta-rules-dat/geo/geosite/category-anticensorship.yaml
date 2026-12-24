@@ -93,19 +93,12 @@ payload:
     - +.ceno.app
     - +.censorship.no
     - +.epicbrowser.com
-    - +.haveibeenpwned.com
-    - +.v2fly.org
-    - +.v2ray.cool
-    - +.v2ray.com
+    - +.applecensorship.com
     - +.torproject.org
     - +.softether-download.com
-    - +.pwnedpasswords.com
-    - +.getlantern.org
-    - +.lantern.io
-    - +.paskoocheh.com
-    - +.citizenlab.ca
+    - +.softether.org
     - +.citizenlab.org
-    - +.applecensorship.com
+    - +.citizenlab.ca
     - +.freebrowser.org
     - +.freewechat.com
     - +.freeweibo.com
@@ -117,7 +110,14 @@ payload:
     - +.manyvoices.news
     - +.pao-pao.net
     - +.wikiunblocked.org
-    - +.softether.org
+    - +.haveibeenpwned.com
+    - +.pwnedpasswords.com
+    - +.getlantern.org
+    - +.lantern.io
+    - +.paskoocheh.com
+    - +.v2ray.com
+    - +.v2ray.cool
+    - +.v2fly.org
     - +.ipfs.eternum.io
     - +.ipfs.lain.la
     - +.ipfs.fleek.co
