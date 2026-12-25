@@ -1,4 +1,9 @@
 payload:
+    - +.benghuai.com
+    - +.bh3.com
+    - +.bhsr.com
+    - +.juequling.com
+    - +.log-upload.mihoyo.com
     - +.mhystatic.com
     - +.mhyurl.cn
     - +.mihayo.com
@@ -8,10 +13,5 @@ payload:
     - +.mihoyogift.com
     - +.mihoyomall.com
     - +.miyoushe.com
-    - +.benghuai.com
-    - +.bh3.com
-    - +.bhsr.com
     - +.themisweeps.com
     - +.yuanshen.com
-    - +.juequling.com
-    - +.log-upload.mihoyo.com

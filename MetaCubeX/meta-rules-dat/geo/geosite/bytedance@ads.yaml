@@ -1,5 +1,6 @@
 payload:
     - +.ad.toutiao.com
+    - +.analytics.tiktok.com
     - +.bds.snssdk.com
     - +.byteadverts.com
     - +.csjplatform.com
@@ -27,7 +28,6 @@ payload:
     - +.pglstatp-toutiao.com
     - +.sf3-ttcdn-tos.pstatp.com
     - +.shoppingads.cn
-    - +.analytics.tiktok.com
     - ads3-normal-hl.zijieapi.com
     - ads3-normal.zijieapi.com
     - ads5-normal-hl.zijieapi.com

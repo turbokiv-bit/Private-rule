@@ -1,6 +1,4 @@
 payload:
-    - amp.akamaized.net
-    - +.openjsf.org
     - +.amp.dev
     - +.ampproject.com
     - +.ampproject.net
@@ -11,4 +9,6 @@ payload:
     - +.jqueryui.com
     - +.mochajs.org
     - +.nodejs.org
+    - +.openjsf.org
+    - amp.akamaized.net
     - cdn.ampproject.org

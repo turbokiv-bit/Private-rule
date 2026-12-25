@@ -2,8 +2,8 @@ payload:
     - DOMAIN-SUFFIX,adfox.ru
     - DOMAIN-SUFFIX,adfox.yandex.ru
     - DOMAIN-SUFFIX,admetrica.ru
-    - DOMAIN-SUFFIX,ads.yandex
     - DOMAIN-SUFFIX,ads.yandex.ru
+    - DOMAIN-SUFFIX,ads.yandex
     - DOMAIN-SUFFIX,adv.yandex.com
     - DOMAIN-SUFFIX,adv.yandex.ru
     - DOMAIN-SUFFIX,an.yandex.ru

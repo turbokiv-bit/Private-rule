@@ -39,6 +39,7 @@ payload:
     - +.myipinfo.cn
     - +.pingip.cn
     - +.seeip.cn
+    - +.testipv6.cn
     - +.todetect.cn
     - +.whatip.cn
     - +.whatismyip.com.cn
@@ -52,4 +53,3 @@ payload:
     - mip.chinaz.com
     - v6test.ipgg.cn
     - whois.pconline.com.cn
-    - +.testipv6.cn

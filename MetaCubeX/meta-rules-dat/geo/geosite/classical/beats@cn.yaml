@@ -3,6 +3,6 @@ payload:
     - DOMAIN-SUFFIX,beats1.com.cn
     - DOMAIN-SUFFIX,beats2.com.cn
     - DOMAIN-SUFFIX,beats4.cn
-    - DOMAIN-SUFFIX,beatsbydre.com
     - DOMAIN-SUFFIX,beatsbydre.com.cn
+    - DOMAIN-SUFFIX,beatsbydre.com
     - DOMAIN-SUFFIX,beatsep.cn

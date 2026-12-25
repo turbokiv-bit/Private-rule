@@ -1,6 +1,4 @@
 payload:
-    - DOMAIN,dropbox.zendesk.com
-    - DOMAIN,paper-attachments.s3.amazonaws.com
     - DOMAIN-SUFFIX,addtodropbox.com
     - DOMAIN-SUFFIX,dash.ai
     - DOMAIN-SUFFIX,db.tt
@@ -24,3 +22,5 @@ payload:
     - DOMAIN-SUFFIX,getdropbox.com
     - DOMAIN-SUFFIX,hellofax.com
     - DOMAIN-SUFFIX,hellosign.com
+    - DOMAIN,dropbox.zendesk.com
+    - DOMAIN,paper-attachments.s3.amazonaws.com

@@ -1,8 +1,4 @@
 payload:
-    - amp.akamaized.net
-    - +.lfai.foundation
-    - +.linuxfoundation.org
-    - +.openjsf.org
     - +.amp.dev
     - +.ampproject.com
     - +.ampproject.net
@@ -11,8 +7,12 @@ payload:
     - +.jquery.com
     - +.jquerymobile.com
     - +.jqueryui.com
+    - +.kernel.org
+    - +.lfai.foundation
+    - +.linux.org
+    - +.linuxfoundation.org
     - +.mochajs.org
     - +.nodejs.org
-    - +.kernel.org
-    - +.linux.org
+    - +.openjsf.org
+    - amp.akamaized.net
     - cdn.ampproject.org

@@ -1,6 +1,4 @@
 payload:
-    - DOMAIN,bybit-exchange.github.io
-    - DOMAIN,bybit.ada.support
     - DOMAIN-SUFFIX,byabcde.com
     - DOMAIN-SUFFIX,byapis.com
     - DOMAIN-SUFFIX,byapps.net
@@ -18,6 +16,8 @@ payload:
     - DOMAIN-SUFFIX,byd3c3.com
     - DOMAIN-SUFFIX,bymj.io
     - DOMAIN-SUFFIX,bytick.com
-    - DOMAIN-SUFFIX,wsot2022.com
     - DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
     - DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+    - DOMAIN-SUFFIX,wsot2022.com
+    - DOMAIN,bybit-exchange.github.io
+    - DOMAIN,bybit.ada.support

@@ -1,12 +1,5 @@
 payload:
-    - DOMAIN,d1unuk07s6td74.cloudfront.net
-    - DOMAIN,d348twzf7a8p5.cloudfront.net
-    - DOMAIN,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
-    - DOMAIN,doy2mn9upadnk.cloudfront.net
-    - DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
-    - DOMAIN,roblox-poc.global.ssl.fastly.net
-    - DOMAIN,robloxcorp.s.llnwi.net
-    - DOMAIN-SUFFIX,roblox.com
+    - DOMAIN-SUFFIX,blox.com
     - DOMAIN-SUFFIX,goblocks.com
     - DOMAIN-SUFFIX,goblox.com
     - DOMAIN-SUFFIX,gooblox.com
@@ -22,13 +15,13 @@ payload:
     - DOMAIN-SUFFIX,ro-blox.com
     - DOMAIN-SUFFIX,roadblocks.com
     - DOMAIN-SUFFIX,roblocks.com
-    - DOMAIN-SUFFIX,rowblox.com
+    - DOMAIN-SUFFIX,roblox-api.arkoselabs.com
     - DOMAIN-SUFFIX,roblox.ca
     - DOMAIN-SUFFIX,roblox.cc
     - DOMAIN-SUFFIX,roblox.cl
-    - DOMAIN-SUFFIX,blox.com
-    - DOMAIN-SUFFIX,rowblocks.com
-    - DOMAIN-SUFFIX,robloxlabs.com
+    - DOMAIN-SUFFIX,roblox.co.jp
+    - DOMAIN-SUFFIX,roblox.co.uk
+    - DOMAIN-SUFFIX,roblox.com
     - DOMAIN-SUFFIX,roblox.de
     - DOMAIN-SUFFIX,roblox.dk
     - DOMAIN-SUFFIX,roblox.eu
@@ -47,6 +40,13 @@ payload:
     - DOMAIN-SUFFIX,roblox.uk
     - DOMAIN-SUFFIX,roblox.us
     - DOMAIN-SUFFIX,roblox.vn
-    - DOMAIN-SUFFIX,roblox.co.uk
-    - DOMAIN-SUFFIX,roblox.co.jp
-    - DOMAIN-SUFFIX,roblox-api.arkoselabs.com
+    - DOMAIN-SUFFIX,robloxlabs.com
+    - DOMAIN-SUFFIX,rowblocks.com
+    - DOMAIN-SUFFIX,rowblox.com
+    - DOMAIN,d1unuk07s6td74.cloudfront.net
+    - DOMAIN,d348twzf7a8p5.cloudfront.net
+    - DOMAIN,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
+    - DOMAIN,doy2mn9upadnk.cloudfront.net
+    - DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
+    - DOMAIN,roblox-poc.global.ssl.fastly.net
+    - DOMAIN,robloxcorp.s.llnwi.net

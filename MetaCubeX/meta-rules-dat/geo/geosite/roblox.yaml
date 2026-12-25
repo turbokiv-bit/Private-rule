@@ -1,12 +1,5 @@
 payload:
-    - d1unuk07s6td74.cloudfront.net
-    - d348twzf7a8p5.cloudfront.net
-    - devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
-    - doy2mn9upadnk.cloudfront.net
-    - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
-    - roblox-poc.global.ssl.fastly.net
-    - robloxcorp.s.llnwi.net
-    - +.roblox.com
+    - +.blox.com
     - +.goblocks.com
     - +.goblox.com
     - +.gooblox.com
@@ -22,13 +15,13 @@ payload:
     - +.ro-blox.com
     - +.roadblocks.com
     - +.roblocks.com
-    - +.rowblox.com
+    - +.roblox-api.arkoselabs.com
     - +.roblox.ca
     - +.roblox.cc
     - +.roblox.cl
-    - +.blox.com
-    - +.rowblocks.com
-    - +.robloxlabs.com
+    - +.roblox.co.jp
+    - +.roblox.co.uk
+    - +.roblox.com
     - +.roblox.de
     - +.roblox.dk
     - +.roblox.eu
@@ -47,6 +40,13 @@ payload:
     - +.roblox.uk
     - +.roblox.us
     - +.roblox.vn
-    - +.roblox.co.uk
-    - +.roblox.co.jp
-    - +.roblox-api.arkoselabs.com
+    - +.robloxlabs.com
+    - +.rowblocks.com
+    - +.rowblox.com
+    - d1unuk07s6td74.cloudfront.net
+    - d348twzf7a8p5.cloudfront.net
+    - devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
+    - doy2mn9upadnk.cloudfront.net
+    - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
+    - roblox-poc.global.ssl.fastly.net
+    - robloxcorp.s.llnwi.net

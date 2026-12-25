@@ -1,4 +1,5 @@
 payload:
+    - +.metered.live
     - iphone-stun.strato-iphone.de
     - numb.viagenie.ca
     - relay.webwormhole.io
@@ -357,4 +358,3 @@ payload:
     - stun3.l.google.com
     - stun4.l.google.com
     - stunserver.org
-    - +.metered.live

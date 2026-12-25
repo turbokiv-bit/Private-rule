@@ -1,9 +1,10 @@
 payload:
-    - +.meitu.com
-    - +.meitudata.com
     - +.designkit.cn
     - +.kaipai.com
     - +.meipai.com
+    - +.meitu.com
+    - +.meitudata.com
+    - +.meitustat.com
     - +.meituxiuxiu.com
     - +.meiyan.com
     - +.miraclevision.com
@@ -11,4 +12,3 @@ payload:
     - +.whee.com
     - +.wink.cn
     - +.zcool.com.cn
-    - +.meitustat.com

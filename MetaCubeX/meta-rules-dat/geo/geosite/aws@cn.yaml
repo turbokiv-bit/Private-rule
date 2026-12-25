@@ -6,6 +6,10 @@ payload:
     - +.amazonwebservices.com.cn
     - +.amazonworkdocs.cn
     - +.amazonworkdocs.com.cn
+    - +.amzndns-cn.biz
+    - +.amzndns-cn.cn
+    - +.amzndns-cn.com
+    - +.amzndns-cn.net
     - +.asfiovnxocqpcry.com.cn
     - +.aws-border.cn
     - +.aws-icp-domain-manager.cn
@@ -21,7 +25,3 @@ payload:
     - +.nwcdinfosec.cn
     - +.route53.cn
     - +.sagemaker.com.cn
-    - +.amzndns-cn.biz
-    - +.amzndns-cn.cn
-    - +.amzndns-cn.com
-    - +.amzndns-cn.net

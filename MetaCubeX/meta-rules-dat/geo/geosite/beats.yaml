@@ -1,5 +1,4 @@
 payload:
-    - beatselectronicsllc.tt.omtrdc.net
     - +.100beatscheap.com
     - +.1monsterbeatsbydreus.com
     - +.2013beatsbydrdreonline.com
@@ -29,9 +28,9 @@ payload:
     - +.ausbeatsbydrdre.com
     - +.beatbd.com
     - +.beatbydre2013.com
-    - +.beatbydremonster.com
     - +.beatbydreheadphonesonsale.com
     - +.beatbydrekopen.com
+    - +.beatbydremonster.com
     - +.beatbydreuk2014.com
     - +.beatdrdres.com
     - +.beatfactoryoutlets.com
@@ -54,8 +53,12 @@ payload:
     - +.beats-seller.com
     - +.beats-soaho.com
     - +.beats1.cc
+    - +.beats1.cn
+    - +.beats1.com.cn
     - +.beats1.tv
     - +.beats123.com
+    - +.beats2.com.cn
+    - +.beats4.cn
     - +.beats4.net
     - +.beats4outlets.com
     - +.beats4salecheap.com
@@ -98,6 +101,8 @@ payload:
     - +.beatsbydre-store.com
     - +.beatsbydre-studio.com
     - +.beatsbydre-us.com
+    - +.beatsbydre.com.cn
+    - +.beatsbydre.com
     - +.beatsbydre.jp
     - +.beatsbydre2081.com
     - +.beatsbydre411.com
@@ -165,22 +170,22 @@ payload:
     - +.beatsbydres-shop.com
     - +.beatsbydresale-uk.com
     - +.beatsbydresalemall2013.com
+    - +.beatsbydresaleonlines-nz.com
     - +.beatsbydresales.us
     - +.beatsbydresalesonline-australia.com
-    - +.beatsbydresaleonlines-nz.com
     - +.beatsbydresdanmark.net
     - +.beatsbydreshop-uk.com
     - +.beatsbydreshops.net
     - +.beatsbydresingapores.com
     - +.beatsbydresingaporesale.com
-    - +.beatsbydrespeakers.com
     - +.beatsbydresold.com
     - +.beatsbydresolohdonline-canada.com
     - +.beatsbydresonline-nz.com
-    - +.beatsbydrestorevip.com
+    - +.beatsbydrespeakers.com
     - +.beatsbydressale.com
     - +.beatsbydressolo.com
     - +.beatsbydresstudio.com
+    - +.beatsbydrestorevip.com
     - +.beatsbydrestudio-australia.com
     - +.beatsbydrestudio.com
     - +.beatsbydretoutlet.com
@@ -222,6 +227,11 @@ payload:
     - +.beatsdresolo2013.com
     - +.beatsdreus.com
     - +.beatsearbudsheadphoness.com
+    - +.beatselectronic.net
+    - +.beatselectronics.com
+    - +.beatsep.cn
+    - +.beatsep.com
+    - +.beatsep.net
     - +.beatsfacstore.com
     - +.beatsfactoroutlets.com
     - +.beatsfactorycollection.com
@@ -229,10 +239,6 @@ payload:
     - +.beatsforcheap-usa.com
     - +.beatsforme.com
     - +.beatsfranceofficiel.com
-    - +.beatselectronic.net
-    - +.beatselectronics.com
-    - +.beatsep.com
-    - +.beatsep.net
     - +.beatsheadphones-discount.com
     - +.beatsheadphones1.com
     - +.beatsheadphones2u.com
@@ -243,7 +249,6 @@ payload:
     - +.beatsheadphoness.com
     - +.beatsheadphonestudio.com
     - +.beatsheadphonesusamall.com
-    - +.bestshoesale2014.net
     - +.beatshopuk.com
     - +.beatsincanada.com
     - +.beatsinsingapore.com
@@ -287,6 +292,7 @@ payload:
     - +.beatswirelesscheap.com
     - +.beatswirelesscuffie.com
     - +.bestbeats4u.com
+    - +.bestshoesale2014.net
     - +.blackfridaydrebeatsnew.com
     - +.blackfridaydrebeatsshop.com
     - +.buybeatsbydre-uk.com
@@ -337,9 +343,9 @@ payload:
     - +.cheapbeatsbydreoutlets2013.com
     - +.cheapbeatsbydresale.com
     - +.cheapbeatsbydreshop.com
-    - +.cheapbeatsdrdresolo.com
     - +.cheapbeatsbydrestudioedition.com
     - +.cheapbeatsbydrestudioutlet.com
+    - +.cheapbeatsdrdresolo.com
     - +.cheapbeatsdrestudios.com
     - +.cheapbeatsheadphone2014.com
     - +.cheapbeatsheadphones.us
@@ -357,9 +363,9 @@ payload:
     - +.cheapheadphonessale.com
     - +.cheapmonsterbeatsbydrdre.com
     - +.cheapmonsterbeatsheadsets.com
-    - +.cheapmonstersbeatsonsale.com
     - +.cheapmonsterbeatssale.com
     - +.cheapmonsterbeatsusa.us
+    - +.cheapmonstersbeatsonsale.com
     - +.cheapnewbeatsbydre.com
     - +.cheapsalemonster.com
     - +.cheapwirelessbeats.com
@@ -394,13 +400,13 @@ payload:
     - +.drdrebeatsretail2013.com
     - +.drdrebeatssale7.com
     - +.drdrebeatsuk.com
+    - +.drdrefnac.com
     - +.drdreheadphonebeats.com
     - +.drdreheadphonekey.com
     - +.drdreheadphonesusstore.com
     - +.drdremonster-beats.com
     - +.drdremonsterdre.com
     - +.drdreprobeatssale.com
-    - +.drdrefnac.com
     - +.drebeats-australia.com
     - +.drebeats-france.com
     - +.drebeats-monster.com
@@ -421,8 +427,8 @@ payload:
     - +.drebeatsforsaleus.com
     - +.drebeatsheadphones-nz.com
     - +.drebeatshome.com
-    - +.drebeatsoutletstore.com
     - +.drebeatsoldes.com
+    - +.drebeatsoutletstore.com
     - +.drebeatspill.com
     - +.drebeatssite.com
     - +.drebeatssolocybermondaysale.com
@@ -477,7 +483,6 @@ payload:
     - +.monsterbeats8beatsbydre.com
     - +.monsterbeatsale.com
     - +.monsterbeatsalestore.com
-    - +.monsterbeatssalg.com
     - +.monsterbeatsau.com
     - +.monsterbeatsbydrdre-nz.com
     - +.monsterbeatsbydrdre-usa.com
@@ -510,6 +515,7 @@ payload:
     - +.monsterbeatspascher.net
     - +.monsterbeatsru.com
     - +.monsterbeatssales.com
+    - +.monsterbeatssalg.com
     - +.monsterbeatsshops.net
     - +.monsterbeatsstore.com
     - +.monsterbeatssydneyaustralia.com
@@ -580,10 +586,4 @@ payload:
     - +.vip-beats.com
     - +.vipbeatsbydre.com
     - +.yourmonsterbeats.com
-    - +.beats1.cn
-    - +.beats1.com.cn
-    - +.beats2.com.cn
-    - +.beats4.cn
-    - +.beatsbydre.com
-    - +.beatsbydre.com.cn
-    - +.beatsep.cn
+    - beatselectronicsllc.tt.omtrdc.net

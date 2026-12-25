@@ -1,12 +1,5 @@
 payload:
     - +.digi-kala.com
-    - +.emalls.ir
-    - +.esam.ir
-    - +.janebi.com
-    - +.janebi.ir
-    - +.sheypoor.com
-    - +.torob.com
-    - +.zanbil.ir
     - +.digikala.com
     - +.digikalabusiness.com
     - +.digikalajet.com
@@ -14,3 +7,10 @@ payload:
     - +.divar.cloud
     - +.divar.ir
     - +.divarcdn.com
+    - +.emalls.ir
+    - +.esam.ir
+    - +.janebi.com
+    - +.janebi.ir
+    - +.sheypoor.com
+    - +.torob.com
+    - +.zanbil.ir

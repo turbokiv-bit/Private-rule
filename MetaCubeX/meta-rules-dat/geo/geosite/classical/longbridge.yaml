@@ -1,4 +1,6 @@
 payload:
+    - DOMAIN-SUFFIX,lbctrl.com
+    - DOMAIN-SUFFIX,lbkrs.com
     - DOMAIN-SUFFIX,longbridge.cloud
     - DOMAIN-SUFFIX,longbridge.cn
     - DOMAIN-SUFFIX,longbridge.com
@@ -8,6 +10,4 @@ payload:
     - DOMAIN-SUFFIX,longbridgeapp.com
     - DOMAIN-SUFFIX,longbridgehk.com
     - DOMAIN-SUFFIX,longportapp.com
-    - DOMAIN-SUFFIX,lbctrl.com
-    - DOMAIN-SUFFIX,lbkrs.com
     - DOMAIN-SUFFIX,wbrks.com

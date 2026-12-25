@@ -1,6 +1,4 @@
 payload:
-    - dropbox.zendesk.com
-    - paper-attachments.s3.amazonaws.com
     - +.addtodropbox.com
     - +.dash.ai
     - +.db.tt
@@ -24,3 +22,5 @@ payload:
     - +.getdropbox.com
     - +.hellofax.com
     - +.hellosign.com
+    - dropbox.zendesk.com
+    - paper-attachments.s3.amazonaws.com

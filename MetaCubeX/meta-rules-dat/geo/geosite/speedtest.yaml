@@ -1,9 +1,9 @@
 payload:
-    - www.speedtest.net.cdn.cloudflare.net
     - +.cdnst.net
     - +.cellmaps.com
     - +.ekahau.cloud
     - +.ekahau.com
+    - +.ookla-speedtest-central.hgconair.hgc.com.hk
     - +.ookla.com
     - +.ooklaserver.net
     - +.pingtest.net
@@ -18,4 +18,4 @@ payload:
     - +.speedtest.tv
     - +.speedtestcustom.com
     - +.webtest.net
-    - +.ookla-speedtest-central.hgconair.hgc.com.hk
+    - www.speedtest.net.cdn.cloudflare.net

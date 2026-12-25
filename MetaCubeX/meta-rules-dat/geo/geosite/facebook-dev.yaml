@@ -1,5 +1,4 @@
 payload:
-    - developers.facebook.com
     - +.accountkit.com
     - +.atscaleconference.com
     - +.botorch.org
@@ -43,3 +42,4 @@ payload:
     - +.rocksdb.net
     - +.rocksdb.org
     - +.yogalayout.com
+    - developers.facebook.com

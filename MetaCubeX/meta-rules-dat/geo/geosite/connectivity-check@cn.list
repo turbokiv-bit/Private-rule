@@ -1,10 +1,10 @@
 DOMAIN-SUFFIX,captive.apple.com
-DOMAIN-SUFFIX,www.gstatic.com
-DOMAIN-SUFFIX,connectivitycheck.platform.hihonorcloud.com
-DOMAIN-SUFFIX,connectivitycheck.platform.hicloud.com
-DOMAIN-SUFFIX,connect.rom.miui.com
 DOMAIN-SUFFIX,conn1.oppomobile.com
 DOMAIN-SUFFIX,conn2.oppomobile.com
-DOMAIN-SUFFIX,www.qualcomm.cn
+DOMAIN-SUFFIX,connect.rom.miui.com
 DOMAIN-SUFFIX,connectivity.samsung.com.cn
+DOMAIN-SUFFIX,connectivitycheck.platform.hicloud.com
+DOMAIN-SUFFIX,connectivitycheck.platform.hihonorcloud.com
 DOMAIN-SUFFIX,wifi.vivo.com.cn
+DOMAIN-SUFFIX,www.gstatic.com
+DOMAIN-SUFFIX,www.qualcomm.cn

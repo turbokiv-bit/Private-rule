@@ -38,6 +38,7 @@ DOMAIN-SUFFIX,ipw.cn
 DOMAIN-SUFFIX,myipinfo.cn
 DOMAIN-SUFFIX,pingip.cn
 DOMAIN-SUFFIX,seeip.cn
+DOMAIN-SUFFIX,testipv6.cn
 DOMAIN-SUFFIX,todetect.cn
 DOMAIN-SUFFIX,whatip.cn
 DOMAIN-SUFFIX,whatismyip.com.cn
@@ -51,4 +52,3 @@ DOMAIN-SUFFIX,ipv6test.wcode.net
 DOMAIN-SUFFIX,mip.chinaz.com
 DOMAIN-SUFFIX,v6test.ipgg.cn
 DOMAIN-SUFFIX,whois.pconline.com.cn
-DOMAIN-SUFFIX,testipv6.cn

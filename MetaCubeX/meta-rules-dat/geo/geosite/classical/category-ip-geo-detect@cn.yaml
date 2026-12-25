@@ -39,6 +39,7 @@ payload:
     - DOMAIN-SUFFIX,myipinfo.cn
     - DOMAIN-SUFFIX,pingip.cn
     - DOMAIN-SUFFIX,seeip.cn
+    - DOMAIN-SUFFIX,testipv6.cn
     - DOMAIN-SUFFIX,todetect.cn
     - DOMAIN-SUFFIX,whatip.cn
     - DOMAIN-SUFFIX,whatismyip.com.cn
@@ -52,4 +53,3 @@ payload:
     - DOMAIN,mip.chinaz.com
     - DOMAIN,v6test.ipgg.cn
     - DOMAIN,whois.pconline.com.cn
-    - DOMAIN-SUFFIX,testipv6.cn

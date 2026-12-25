@@ -1,4 +1,5 @@
 payload:
+    - +.livestream.com
     - +.vhx.tv
     - +.vhxqa1.com
     - +.vhxqa2.com
@@ -14,4 +15,3 @@ payload:
     - +.vimeogoods.com
     - +.vimeoondemand.com
     - +.vimeostatus.com
-    - +.livestream.com

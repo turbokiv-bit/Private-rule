@@ -1,4 +1,5 @@
 payload:
+    - +.cn-cdn1.skymansion.net
     - +.sky
     - +.sky.com
     - +.skyassets.com
@@ -11,4 +12,3 @@ payload:
     - +.skysports.ie
     - +.skysportsonline.com
     - +.skysportsracing.com
-    - +.cn-cdn1.skymansion.net

@@ -1,17 +1,14 @@
 payload:
-    - +.google.cn
+    - +.265.com
     - +.g.cn
+    - +.ggpht.cn
     - +.gkecnapps.cn
+    - +.google.cn
     - +.googlecnapps.cn
     - +.gstatic.cn
     - +.gstaticcnapps.cn
-    - +.265.com
     - +.gvt1-cn.com
     - +.gvt2-cn.com
-    - recaptcha-cn.net
-    - recaptcha.net
-    - www.recaptcha-cn.net
-    - www.recaptcha.net
     - 2mdn-cn.net
     - 2mdn.net
     - admob-cn.com
@@ -27,6 +24,7 @@ payload:
     - beacons3.gvt2.com
     - c.admob.com
     - c.android.clients.google.com
+    - c.pki.goog
     - cache-management-prod.google.com
     - cache.pack.google.com
     - checkin.gstatic.com
@@ -36,6 +34,9 @@ payload:
     - clientservices.googleapis.com
     - cn.widevine.com
     - connectivitycheck.gstatic.com
+    - crashlyticsreports-pa.googleapis.com
+    - crl.pki.goog
+    - crls.pki.goog
     - csi.gstatic.com
     - dartsearch-cn.net
     - dg-meta.video.google.com
@@ -45,6 +46,7 @@ payload:
     - doubleclick.net
     - download.mlcc.google.com
     - download.tensorflow.google.com
+    - firebase-settings.crashlytics.com
     - fontfiles.googleapis.com
     - fonts.googleapis.com
     - fonts.gstatic.com
@@ -76,18 +78,25 @@ payload:
     - gstatic-cn.com
     - gstaticadssl.l.google.com
     - gtm.oasisfeng.com
+    - i.pki.goog
     - imasdk.googleapis.com
+    - o.pki.goog
+    - ocsp.pki.goog
     - pagead-googlehosted.l.google.com
     - performanceparameters.googleapis.com
+    - pki-goog.l.google.com
     - prod-controlbe.floonet.goog
     - prod-databe.floonet.goog
     - prod.databe.floonet.goog
     - qiao-cn.com
     - qpx.googleflights.net
+    - recaptcha-cn.net
+    - recaptcha.net
     - redirector.bdn.dev
     - redirector.c.chat.google.com
     - redirector.c.mail.google.com
     - redirector.c.pack.google.com
+    - redirector.c.play.google.com
     - redirector.c.youtubeeducation.com
     - redirector.gcpcdn.gvt1.com
     - redirector.gvt1.com
@@ -104,6 +113,7 @@ payload:
     - staging.databe.floonet.goog
     - tac.googleapis.com
     - tools.google.com
+    - update.crashlytics.com
     - update.googleapis.com
     - wear.googleapis.com
     - www-google-analytics.l.google.com
@@ -111,15 +121,5 @@ payload:
     - www.destinationurl.com
     - www.gstatic.com
     - www.pxcc.com
-    - crashlyticsreports-pa.googleapis.com
-    - firebase-settings.crashlytics.com
-    - update.crashlytics.com
-    - redirector.c.play.google.com
-    - pki-goog.l.google.com
-    - c.pki.goog
-    - i.pki.goog
-    - o.pki.goog
-    - crl.pki.goog
-    - crls.pki.goog
-    - ocsp.pki.goog
-    - +.ggpht.cn
+    - www.recaptcha-cn.net
+    - www.recaptcha.net

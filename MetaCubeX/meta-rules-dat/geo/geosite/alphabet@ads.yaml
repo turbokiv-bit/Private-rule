@@ -3,6 +3,7 @@ payload:
     - +.2mdn.net
     - +.admob-cn.com
     - +.admob.com
+    - +.ads.youtube.com
     - +.adsense.com
     - +.adsensecustomsearchads.com
     - +.adsenseformobileapps.com
@@ -15,15 +16,15 @@ payload:
     - +.adwordsexpress.com
     - +.analytics-alv.google.com
     - +.app-ads-services.com
-    - +.app-analytics-services.com
     - +.app-analytics-services-att.com
+    - +.app-analytics-services.com
     - +.app-measurement-cn.com
     - +.app-measurement.com
     - +.doubleclick-cn.net
     - +.doubleclick.cn
     - +.doubleclick.com
-    - +.doubleclick.net
     - +.doubleclick.ne.jp
+    - +.doubleclick.net
     - +.fcmatch.google.com
     - +.google-analytics-cn.com
     - +.google-analytics.com
@@ -47,10 +48,9 @@ payload:
     - +.googletraveladservices.com
     - +.googlevads-cn.com
     - +.mail-ads.google.com
-    - +.mobileads.google.com
     - +.marketingplatform.google.com
+    - +.mobileads.google.com
     - +.pagead.l.google.com
     - +.partnerad.l.google.com
     - +.urchin.com
     - analytics.google.com
-    - +.ads.youtube.com

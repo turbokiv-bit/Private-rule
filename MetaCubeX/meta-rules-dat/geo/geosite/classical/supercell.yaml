@@ -1,6 +1,4 @@
 payload:
-    - DOMAIN,supercell.helpshift.com
-    - DOMAIN,supercell.zendesk.com
     - DOMAIN-SUFFIX,boombeach.com
     - DOMAIN-SUFFIX,brawlstars.com
     - DOMAIN-SUFFIX,brawlstarsgame.com
@@ -22,3 +20,5 @@ payload:
     - DOMAIN-SUFFIX,supercellid.com
     - DOMAIN-SUFFIX,supercellstore.com
     - DOMAIN-SUFFIX,supr.cl
+    - DOMAIN,supercell.helpshift.com
+    - DOMAIN,supercell.zendesk.com

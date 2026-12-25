@@ -1,6 +1,4 @@
 payload:
-    - DOMAIN,p3-novel.byteimg.com
-    - DOMAIN,p6-novel.byteimg.com
     - DOMAIN-SUFFIX,activity-zhendingtech.com
     - DOMAIN-SUFFIX,changdunovel.com
     - DOMAIN-SUFFIX,fanqiecopyright.com
@@ -40,7 +38,9 @@ payload:
     - DOMAIN,log5-applog-hl.fqnovel.com
     - DOMAIN,log5-applog.fqnovel.com
     - DOMAIN,p3-ad-sign.byteimg.com
+    - DOMAIN,p3-novel.byteimg.com
     - DOMAIN,p6-ad-sign.byteimg.com
+    - DOMAIN,p6-novel.byteimg.com
     - DOMAIN,p9-ad-sign.byteimg.com
     - DOMAIN,rtlog3-applog-hl.fqnovel.com
     - DOMAIN,rtlog3-applog.fqnovel.com

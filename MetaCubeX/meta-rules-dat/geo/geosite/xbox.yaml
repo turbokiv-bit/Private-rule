@@ -1,10 +1,25 @@
 payload:
-    - prodforza.blob.core.windows.net
-    - +.xbox
+    - +.beth.games
+    - +.bethesda.net
+    - +.bethesdagamestudios.com
+    - +.bethsoft.com
+    - +.callersbane.com
+    - +.doom.com
+    - +.elderscrolls.com
+    - +.forza.net
+    - +.forzamotorsport.net
+    - +.forzaracingchampionship.com
+    - +.forzarc.com
     - +.gamepass.com
+    - +.minecraft-services.net
+    - +.minecraft.net
+    - +.minecraftservices.com
+    - +.minecraftshop.com
+    - +.mojang.com
     - +.orithegame.com
     - +.renovacionxboxlive.com
     - +.tellmewhygame.com
+    - +.xbox
     - +.xbox.co
     - +.xbox.com
     - +.xbox.eu
@@ -16,6 +31,7 @@ payload:
     - +.xboxab.com
     - +.xboxgamepass.com
     - +.xboxgamestudios.com
+    - +.xboxlive.cn
     - +.xboxlive.com
     - +.xboxone.co
     - +.xboxone.com
@@ -24,20 +40,4 @@ payload:
     - +.xboxservices.com
     - +.xboxstudios.com
     - +.xbx.lv
-    - +.beth.games
-    - +.bethesda.net
-    - +.bethesdagamestudios.com
-    - +.bethsoft.com
-    - +.doom.com
-    - +.elderscrolls.com
-    - +.forza.net
-    - +.forzamotorsport.net
-    - +.forzaracingchampionship.com
-    - +.forzarc.com
-    - +.callersbane.com
-    - +.minecraft-services.net
-    - +.minecraft.net
-    - +.minecraftservices.com
-    - +.minecraftshop.com
-    - +.mojang.com
-    - +.xboxlive.cn
+    - prodforza.blob.core.windows.net

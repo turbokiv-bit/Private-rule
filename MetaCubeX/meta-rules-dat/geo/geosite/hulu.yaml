@@ -1,5 +1,4 @@
 payload:
-    - hulu.playback.edge.bamgrid.com
     - +.112263.com
     - +.callhulu.com
     - +.findyourlimits.com
@@ -47,3 +46,4 @@ payload:
     - +.registerhulu.com
     - +.thehulubraintrust.com
     - +.wwwhuluplus.com
+    - hulu.playback.edge.bamgrid.com

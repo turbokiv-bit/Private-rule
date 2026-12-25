@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,aod-ssl.itunes.apple.com
 DOMAIN-SUFFIX,aod.itunes.apple.com
 DOMAIN-SUFFIX,apptrailers.itunes.apple.com
+DOMAIN-SUFFIX,bag-cdn.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,bag.itunes.apple.com
 DOMAIN-SUFFIX,bookkeeper.itunes.apple.com
 DOMAIN-SUFFIX,client-api.itunes.apple.com
@@ -20,6 +21,11 @@ DOMAIN-SUFFIX,inappcheck-lb.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,inappcheck.itunes.apple.com
 DOMAIN-SUFFIX,init.itunes.apple.com
 DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,itunesconnect.apple.com
 DOMAIN-SUFFIX,misc-assets.itunes.apple.com
 DOMAIN-SUFFIX,musicstatus.itunes.apple.com
 DOMAIN-SUFFIX,mvod.itunes.apple.com
@@ -27,6 +33,7 @@ DOMAIN-SUFFIX,myapp.itunes.apple.com
 DOMAIN-SUFFIX,mzstorekit.itunes.apple.com
 DOMAIN-SUFFIX,np-edge.itunes.apple.com
 DOMAIN-SUFFIX,osxapps.itunes.apple.com
+DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,pd-nk.itunes.apple.com
 DOMAIN-SUFFIX,pd.itunes.apple.com
 DOMAIN-SUFFIX,play-edge.itunes.apple.com
@@ -45,10 +52,3 @@ DOMAIN-SUFFIX,sync.itunes.apple.com
 DOMAIN-SUFFIX,tf-feedback.itunes.apple.com
 DOMAIN-SUFFIX,universal-activity-service.itunes.apple.com
 DOMAIN-SUFFIX,upp.itunes.apple.com
-DOMAIN-SUFFIX,bag-cdn.itunes-apple.com.akadns.net
-DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
-DOMAIN-SUFFIX,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
-DOMAIN-SUFFIX,itunes-apple.com.akadns.net
-DOMAIN-SUFFIX,itunes.apple.com
-DOMAIN-SUFFIX,itunesconnect.apple.com
-DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com

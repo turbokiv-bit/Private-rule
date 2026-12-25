@@ -1,6 +1,4 @@
 payload:
-    - zftksc.cdn-settings.appsflyersdk.com
-    - zftksc.launches.appsflyersdk.com
     - +.binance.cc
     - +.binance.charity
     - +.binance.cloud
@@ -12,7 +10,9 @@ payload:
     - +.binance.org
     - +.binance.us
     - +.binance.vision
+    - +.binanceapi.com
     - +.binancecnt.com
+    - +.binanceru.net
     - +.binancezh.be
     - +.binancezh.biz
     - +.binancezh.cc
@@ -28,12 +28,10 @@ payload:
     - +.binancezh.pro
     - +.binancezh.sh
     - +.binancezh.top
-    - +.binanceapi.com
-    - +.binanceru.net
     - +.bmwweb.solutions
     - +.bnappweb.black
-    - +.bnbstatic.com
     - +.bnbchain.org
+    - +.bnbstatic.com
     - +.bntrace.com
     - +.bsappapi.cc
     - +.bsappapi.com
@@ -44,3 +42,5 @@ payload:
     - +.saasexch.com
     - +.saasexch.info
     - +.saasexch.io
+    - zftksc.cdn-settings.appsflyersdk.com
+    - zftksc.launches.appsflyersdk.com

@@ -1,4 +1,6 @@
 payload:
+    - +.lbctrl.com
+    - +.lbkrs.com
     - +.longbridge.cloud
     - +.longbridge.cn
     - +.longbridge.com
@@ -8,6 +10,4 @@ payload:
     - +.longbridgeapp.com
     - +.longbridgehk.com
     - +.longportapp.com
-    - +.lbctrl.com
-    - +.lbkrs.com
     - +.wbrks.com

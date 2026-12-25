@@ -1,5 +1,5 @@
 payload:
-    - DOMAIN-SUFFIX,giftatdw.cn
+    - DOMAIN-SUFFIX,dewu-inc.com
     - DOMAIN-SUFFIX,dewu-inner.com
     - DOMAIN-SUFFIX,dewu-inner.net
     - DOMAIN-SUFFIX,dewu.co
@@ -19,9 +19,9 @@ payload:
     - DOMAIN-SUFFIX,du8.ltd
     - DOMAIN-SUFFIX,dw2.co
     - DOMAIN-SUFFIX,dw4.co
-    - DOMAIN-SUFFIX,dewu-inc.com
     - DOMAIN-SUFFIX,dwhhd.cn
     - DOMAIN-SUFFIX,dwhhd.com
+    - DOMAIN-SUFFIX,giftatdw.cn
     - DOMAIN-SUFFIX,giftatdw.com
     - DOMAIN-SUFFIX,giftattoday.com
     - DOMAIN-SUFFIX,growthsharebounce.cn
@@ -39,8 +39,8 @@ payload:
     - DOMAIN-SUFFIX,shizhuang-inc.net
     - DOMAIN-SUFFIX,theduapp.cn
     - DOMAIN-SUFFIX,theduapp.com
-    - DOMAIN-SUFFIX,womendedw.com
-    - DOMAIN-SUFFIX,wodehaodewu.cn
-    - DOMAIN-SUFFIX,womendedw.cn
     - DOMAIN-SUFFIX,theduapp.com.cn
     - DOMAIN-SUFFIX,thepoizon.ru
+    - DOMAIN-SUFFIX,wodehaodewu.cn
+    - DOMAIN-SUFFIX,womendedw.cn
+    - DOMAIN-SUFFIX,womendedw.com

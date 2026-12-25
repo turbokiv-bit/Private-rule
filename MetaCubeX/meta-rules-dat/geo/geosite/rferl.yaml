@@ -1,5 +1,4 @@
 payload:
-    - +.rferl.org
     - +.azadiradio.com
     - +.azadliq.org
     - +.azathabar.com
@@ -22,6 +21,7 @@ payload:
     - +.radiomarsho.com
     - +.radiosvoboda.org
     - +.radiotavisupleba.ge
+    - +.rferl.org
     - +.severreal.org
     - +.sibreal.org
     - +.slobodnaevropa.mk

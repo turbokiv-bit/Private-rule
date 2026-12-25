@@ -31,9 +31,9 @@ payload:
     - +.iwanad.baidu.com
     - +.miaowu.baidu.com
     - +.mipcache.bdstatic.com
-    - +.mobads.baidu.com
     - +.mobads-logs.baidu.com
     - +.mobads-pre-config.cdn.bcebos.com
+    - +.mobads.baidu.com
     - +.mountain.zhidao.baidu.com
     - +.nsclick.baidu.com
     - +.nsclickvideo.baidu.com

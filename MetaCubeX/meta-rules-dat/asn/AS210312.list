@@ -1,4 +1,3 @@
-IP-CIDR,147.189.218.0/24
 IP-CIDR6,2a0d:3dc1:71ff::/48
 IP-CIDR6,2a0d:3dc1:7200::/48
 IP-CIDR6,2a0d:3dc1:7207::/48
@@ -6,6 +5,7 @@ IP-CIDR6,2a0d:3dc1:7208::/48
 IP-CIDR6,2a0d:3dc1:7d0f::/48
 IP-CIDR6,2a0d:3dc1:7d11::/48
 IP-CIDR6,2a0d:3dc1:7d12::/48
+IP-CIDR6,2a0d:3dc1:b562::/48
 IP-CIDR6,2a0d:3dc1:b5b8::/47
 IP-CIDR6,2a0d:3dc1:bd10::/47
 IP-CIDR6,2a0d:3dc1:bfd8::/47
@@ -13,4 +13,4 @@ IP-CIDR6,2a0d:3dc1:bfda::/48
 IP-CIDR6,2a0d:3dc1:c069::/48
 IP-CIDR6,2a0d:3dc1:c3cd::/48
 IP-CIDR6,2a0d:3dc1:c3ce::/47
-IP-CIDR6,2a0d:3dc1:c3ef::/48
+IP-CIDR6,2a0d:3dc1:c7df::/48

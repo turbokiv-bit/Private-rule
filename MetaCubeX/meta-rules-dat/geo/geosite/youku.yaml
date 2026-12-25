@@ -1,14 +1,5 @@
 payload:
-    - ykimg.alicdn.com
     - +.9xsecndns.cn
-    - +.kumiao.com
-    - +.soku.com
-    - +.tudou.com
-    - +.ykimg.com
-    - +.youku.com
-    - +.youkuhonor.com
-    - +.youku.tv
-    - +.youkuplay.com
     - +.ad.api.3g.youku.com
     - +.ad.api.mobile.youku.com
     - +.ad.mobile.youku.com
@@ -18,6 +9,7 @@ payload:
     - +.ems.youku.com
     - +.guanggaoad.youku.com
     - +.h-adashx.ut.youku.com
+    - +.kumiao.com
     - +.lstat.youku.com
     - +.mobilemsg.youku.com
     - +.msg.youku.com
@@ -25,8 +17,16 @@ payload:
     - +.passport-log.youku.com
     - +.pl.youku.com
     - +.s-adashx.ut.youku.com
+    - +.soku.com
     - +.stat.youku.com
     - +.statis.api.3g.youku.com
+    - +.tudou.com
     - +.v6-adashx.ut.youku.com
     - +.yk-ssp.ad.youku.com
     - +.ykad-data.youku.com
+    - +.ykimg.com
+    - +.youku.com
+    - +.youku.tv
+    - +.youkuhonor.com
+    - +.youkuplay.com
+    - ykimg.alicdn.com

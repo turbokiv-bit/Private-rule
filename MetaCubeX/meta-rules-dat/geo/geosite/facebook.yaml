@@ -1,10 +1,10 @@
 payload:
-    - fbcdn-a.akamaihd.net
     - +.aboutfacebook.com
     - +.accessfacebookfromschool.com
     - +.acebooik.com
     - +.acebook.com
     - +.advancediddetection.com
+    - +.analytics.facebook.com
     - +.askfacebook.net
     - +.askfacebook.org
     - +.atdmt2.com
@@ -111,6 +111,7 @@ payload:
     - +.facebook30.net
     - +.facebook30.org
     - +.facebook4business.com
+    - +.facebookads.com
     - +.facebookadvertisingsecrets.com
     - +.facebookatschool.com
     - +.facebookawards.com
@@ -200,6 +201,7 @@ payload:
     - +.facebooktv.org
     - +.facebookvacation.com
     - +.facebookw.com
+    - +.facebookwork.com
     - +.facebookworld.com
     - +.facebool.com
     - +.facebool.info
@@ -369,7 +371,9 @@ payload:
     - +.nextstop.com
     - +.online-deals.net
     - +.opencreate.org
+    - +.pixel.facebook.com
     - +.reachtheworldonfacebook.com
+    - +.redkix.com
     - +.shopfacebook.com
     - +.sportsfacebook.com
     - +.sportstream.com
@@ -382,6 +386,8 @@ payload:
     - +.toplayerserver.com
     - +.viewpointsfromfacebook.com
     - +.whyfacebook.com
+    - +.workplace.com
+    - +.workplaceusecases.com
     - +.worldhack.com
     - +.www-facebook.com
     - +.wwwfacebok.com
@@ -389,10 +395,4 @@ payload:
     - +.wwwmfacebook.com
     - +.zuckerberg.com
     - +.zuckerberg.net
-    - +.facebookwork.com
-    - +.redkix.com
-    - +.workplace.com
-    - +.workplaceusecases.com
-    - +.analytics.facebook.com
-    - +.facebookads.com
-    - +.pixel.facebook.com
+    - fbcdn-a.akamaihd.net

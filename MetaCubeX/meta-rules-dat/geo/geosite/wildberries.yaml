@@ -13,7 +13,14 @@ payload:
     - +.rwbautomation.tech
     - +.rwbgeo.ru
     - +.vamzakaz.ru
+    - +.velberis.ru
+    - +.vildberis.ru
     - +.vsemrabota.ru
+    - +.waildberies.ru
+    - +.waldberies.ru
+    - +.waldberis.ru
+    - +.walderis.ru
+    - +.wallberis.ru
     - +.warehouse.domains
     - +.wb-bank.ru
     - +.wb-basket.ru
@@ -39,28 +46,6 @@ payload:
     - +.wbtek.ru
     - +.wbwh.ru
     - +.wbwh.tech
-    - +.wibes.com
-    - +.wibes.ru
-    - +.wildberries.am
-    - +.wildberries.by
-    - +.wildberries.es
-    - +.wildberries.eu
-    - +.wildberries.ge
-    - +.wildberries.kg
-    - +.wildberries.kz
-    - +.wildberries.lt
-    - +.wildberries.ru
-    - +.wildberries.tj
-    - +.wildberries.tm
-    - +.wildberries.uz
-    - +.xn--90ab.com
-    - +.velberis.ru
-    - +.vildberis.ru
-    - +.waildberies.ru
-    - +.waldberies.ru
-    - +.waldberis.ru
-    - +.walderis.ru
-    - +.wallberis.ru
     - +.weildberries.ru
     - +.welberris.ru
     - +.weldberies.ru
@@ -68,6 +53,8 @@ payload:
     - +.weldberric.ru
     - +.wellberes.ru
     - +.wellberies.ru
+    - +.wibes.com
+    - +.wibes.ru
     - +.widberri.ru
     - +.widberris.ru
     - +.wieldberris.ru
@@ -81,6 +68,19 @@ payload:
     - +.wildberdes.ru
     - +.wildberiss.ru
     - +.wildberr.ru
+    - +.wildberries.am
+    - +.wildberries.by
+    - +.wildberries.co.il
+    - +.wildberries.es
+    - +.wildberries.eu
+    - +.wildberries.ge
+    - +.wildberries.kg
+    - +.wildberries.kz
+    - +.wildberries.lt
+    - +.wildberries.ru
+    - +.wildberries.tj
+    - +.wildberries.tm
+    - +.wildberries.uz
     - +.wildberriess.ru
     - +.wildberrise.ru
     - +.wildbiries.ru
@@ -97,15 +97,15 @@ payload:
     - +.wolfberries.ru
     - +.xn--80acbjgmges7ca.xn--p1ai
     - +.xn--80acbjgsdq2cl.xn--p1ai
-    - +.wildberries.co.il
+    - +.xn--90ab.com
     - ads-gate.wildberries.ru
     - ads-media.wildberries.ru
     - ads.wildberries.ru
-    - advert-api.wb.ru
     - advert-api-sandbox.wb.ru
-    - advert-media-api.wb.ru
-    - advert-api.wildberries.ru
     - advert-api-sandbox.wildberries.ru
+    - advert-api.wb.ru
+    - advert-api.wildberries.ru
+    - advert-media-api.wb.ru
     - advert-media-api.wildberries.ru
     - analytics-stage.wildberries.ru
     - analytics.wildberries.ru

@@ -1,4 +1,9 @@
 payload:
+    - +.codei.sh
+    - +.codeish.co
+    - +.codeish.io
+    - +.heroku-app.com
+    - +.heroku-charge.com
     - +.heroku.co
     - +.heroku.com
     - +.heroku.me
@@ -6,8 +11,3 @@ payload:
     - +.herokucdn.com
     - +.herokucharge.com
     - +.herokussl.com
-    - +.heroku-app.com
-    - +.heroku-charge.com
-    - +.codei.sh
-    - +.codeish.co
-    - +.codeish.io

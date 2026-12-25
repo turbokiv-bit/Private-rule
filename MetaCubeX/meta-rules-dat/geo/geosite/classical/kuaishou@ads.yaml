@@ -4,6 +4,6 @@ payload:
     - DOMAIN-SUFFIX,adukwai.com
     - DOMAIN-SUFFIX,e.kuaishou.cn
     - DOMAIN-SUFFIX,e.kuaishou.com
+    - DOMAIN,apilog-web.acfun.cn
     - DOMAIN,log-sdk.gifshow.com
     - DOMAIN,wlog.kuaishou.com
-    - DOMAIN,apilog-web.acfun.cn

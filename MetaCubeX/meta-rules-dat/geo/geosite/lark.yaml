@@ -1,6 +1,9 @@
 payload:
+    - +.anycross.com
     - +.baseopendev.com
+    - +.blmpb.com
     - +.bytecloud.com
+    - +.bytedancehermestest.com
     - +.byteoc.com
     - +.bytewebservice.com
     - +.bytexns.cn
@@ -8,13 +11,6 @@ payload:
     - +.bytexns.net
     - +.bytexopen.com
     - +.bytexservice.com
-    - +.meegobeta.com
-    - +.okr.cn
-    - +.okr.com
-    - +.vscenevideo.com
-    - +.anycross.com
-    - +.blmpb.com
-    - +.bytedancehermestest.com
     - +.falconsending.com
     - +.fei-shu.cn
     - +.feishu-3rd-party-services.com
@@ -47,16 +43,13 @@ payload:
     - +.feishustatus.cn
     - +.feishuvc.cn
     - +.feishuvc.com
+    - +.frontier-lark-lb-v3.lf.bytelb.net
     - +.getfeishu.cn
     - +.getfeishu.com
     - +.getsays.cn
     - +.getsays.com
     - +.lackvc.cn
-    - +.securityfeishu.cn
-    - +.securityfs.cn
-    - +.statusfeishu.cn
-    - +.larkofficecdn.com
-    - +.larkofficepkg.com
+    - +.lark-passport-qa-sg.net
     - +.lark.cn
     - +.larkcloud.com
     - +.larkcloud.net
@@ -64,26 +57,33 @@ payload:
     - +.larkmeetings.cn
     - +.larkmeetings.com
     - +.larkoffice.com
-    - +.thelarkcloud.com
+    - +.larkoffice.com.bytedns1.com
     - +.larkofficeapp-boe.com
     - +.larkofficeapp-pre.com
     - +.larkofficeapp.com
     - +.larkofficeboe.com
-    - +.lark-passport-qa-sg.net
-    - +.statuslarkoffice.com
-    - +.larkrooms.cn
-    - +.larkofficepre.com
+    - +.larkofficecdn.com
     - +.larkofficeimg.com
+    - +.larkofficepkg.com
+    - +.larkofficepre.com
+    - +.larkrooms.cn
     - +.larkrooms.com
     - +.larksuite-pre.com
     - +.larksuite.com
-    - +.larkvc.com
-    - +.larksuiteimg.com
+    - +.larksuite.com.ttdns1.com
+    - +.larksuite.com.ttdns2.com
     - +.larksuitecdn.com
     - +.larksuiteimg-boe.com
     - +.larksuiteimg-pre.com
+    - +.larksuiteimg.com
+    - +.larkvc.com
+    - +.meegobeta.com
+    - +.okr.cn
+    - +.okr.com
     - +.okr.com.cn
-    - +.larksuite.com.ttdns2.com
-    - +.larksuite.com.ttdns1.com
-    - +.frontier-lark-lb-v3.lf.bytelb.net
-    - +.larkoffice.com.bytedns1.com
+    - +.securityfeishu.cn
+    - +.securityfs.cn
+    - +.statusfeishu.cn
+    - +.statuslarkoffice.com
+    - +.thelarkcloud.com
+    - +.vscenevideo.com

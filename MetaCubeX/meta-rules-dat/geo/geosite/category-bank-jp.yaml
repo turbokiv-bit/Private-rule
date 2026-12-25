@@ -1,10 +1,8 @@
 payload:
-    - +.a-bank.jp
-    - +.smtb.jp
-    - +.sonybank.jp
     - +.114bank.co.jp
     - +.77bank.co.jp
     - +.82bank.co.jp
+    - +.a-bank.jp
     - +.akita-bank.co.jp
     - +.aozorabank.co.jp
     - +.ashikagabank.co.jp
@@ -70,6 +68,8 @@ payload:
     - +.shonai.co.jp
     - +.smbc.co.jp
     - +.smbctb.co.jp
+    - +.smtb.jp
+    - +.sonybank.jp
     - +.surugabank.co.jp
     - +.tajimabank.co.jp
     - +.tochigibank.co.jp

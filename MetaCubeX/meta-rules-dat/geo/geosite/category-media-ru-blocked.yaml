@@ -1,6 +1,7 @@
 payload:
-    - +.ozodi.org
-    - +.ovd.info
+    - +.24.kg
+    - +.9tv.co.il
+    - +.activatica.org
     - +.agents.media
     - +.arbatmedia.kz
     - +.arsvest.ru
@@ -15,6 +16,7 @@ payload:
     - +.chronicles.media
     - +.colta.ru
     - +.currenttime.tv
+    - +.cursorinfo.co.il
     - +.cyxymu.info
     - +.discours.io
     - +.dovod.online
@@ -37,9 +39,9 @@ payload:
     - +.holod.media
     - +.hromadske.ua
     - +.idelreal.org
+    - +.interfax.com.ua
     - +.istories.media
     - +.itsmycity.ru
-    - +.zona.media
     - +.kasparov.ru
     - +.kavkaz-uzel.eu
     - +.kavkazr.com
@@ -47,10 +49,8 @@ payload:
     - +.korrespondent.net
     - +.kovcheg.live
     - +.krymr.com
-    - +.24.kg
-    - +.zerkalo.io
-    - +.zasekin.ru
-    - +.zahav.ru
+    - +.locals.md
+    - +.mbk-news.appspot.com
     - +.mediazona.ca
     - +.meduza.io
     - +.metla.press
@@ -63,19 +63,19 @@ payload:
     - +.novayagazeta.ru
     - +.openmedia.io
     - +.opposition-news.com
-    - +.paperpaper.ru
-    - +.activatica.org
-    - +.locals.md
+    - +.ovd.info
     - +.ovdinfo.legal
+    - +.ozodi.org
+    - +.paperpaper.ru
     - +.poligon.media
     - +.polit.ru
-    - +.wonderzine.com
+    - +.portal.lviv.ua
     - +.pravda.com
-    - +.votvot.tv
+    - +.pravda.com.ua
     - +.proekt.media
     - +.prosleduet.media
     - +.provereno.media
-    - +.vot-tak.tv
+    - +.r4.err.ee
     - +.radiosakharov.org
     - +.rbc.ua
     - +.realist.online
@@ -83,8 +83,8 @@ payload:
     - +.rferl.org
     - +.roar-review.com
     - +.rucriminal.info
-    - +.voanews.com
-    - +.vesma.today
+    - +.rus.delfi.lv
+    - +.rus.jauns.lv
     - +.sakhalin.info
     - +.semnasem.org
     - +.severreal.org
@@ -121,13 +121,13 @@ payload:
     - +.unian.ua
     - +.usa.one
     - +.verstka.media
-    - +.rus.jauns.lv
+    - +.vesma.today
     - +.vesty.co.il
-    - +.rus.delfi.lv
-    - +.r4.err.ee
-    - +.pravda.com.ua
-    - +.portal.lviv.ua
-    - +.mbk-news.appspot.com
-    - +.interfax.com.ua
-    - +.cursorinfo.co.il
-    - +.9tv.co.il
+    - +.voanews.com
+    - +.vot-tak.tv
+    - +.votvot.tv
+    - +.wonderzine.com
+    - +.zahav.ru
+    - +.zasekin.ru
+    - +.zerkalo.io
+    - +.zona.media

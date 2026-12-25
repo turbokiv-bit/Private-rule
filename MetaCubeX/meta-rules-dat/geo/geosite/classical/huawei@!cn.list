@@ -1,7 +1,3 @@
-DOMAIN-SUFFIX,dbankcloud.ru
-DOMAIN-SUFFIX,dt.dbankcloud.ru
-DOMAIN-SUFFIX,huaweicloud-dns.net
-DOMAIN-SUFFIX,huaweicloud-dns.org
 DOMAIN-SUFFIX,ae-ad-1.myhuaweicloud.com
 DOMAIN-SUFFIX,af-east-201.myhuaweicloud.com
 DOMAIN-SUFFIX,af-north-1.myhuaweicloud.com
@@ -21,6 +17,8 @@ DOMAIN-SUFFIX,as-south-201.myhuaweicloud.com
 DOMAIN-SUFFIX,as-south-205.myhuaweicloud.com
 DOMAIN-SUFFIX,as-south-207.myhuaweicloud.com
 DOMAIN-SUFFIX,ca-east-201.myhuaweicloud.com
+DOMAIN-SUFFIX,dbankcloud.ru
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,eu-central-201.myhuaweicloud.com
 DOMAIN-SUFFIX,eu-central-202.myhuaweicloud.com
 DOMAIN-SUFFIX,eu-north-201.myhuaweicloud.com
@@ -28,6 +26,8 @@ DOMAIN-SUFFIX,eu-west-0.myhuaweicloud.com
 DOMAIN-SUFFIX,eu-west-1.myhuaweicloud.com
 DOMAIN-SUFFIX,eu-west-101.myhuaweicloud.com
 DOMAIN-SUFFIX,eu-west-201.myhuaweicloud.com
+DOMAIN-SUFFIX,huaweicloud-dns.net
+DOMAIN-SUFFIX,huaweicloud-dns.org
 DOMAIN-SUFFIX,la-north-2.myhuaweicloud.com
 DOMAIN-SUFFIX,la-north-205.myhuaweicloud.com
 DOMAIN-SUFFIX,la-south-2.myhuaweicloud.com

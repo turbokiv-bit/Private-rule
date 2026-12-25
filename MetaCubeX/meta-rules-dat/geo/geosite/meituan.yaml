@@ -1,15 +1,7 @@
 payload:
+    - +.100.me
     - +.51ping.com
     - +.baobaoaichi.cn
-    - +.dianping.com
-    - +.dpfile.com
-    - +.maoyan.com
-    - +.meituan.com
-    - +.meituan.net
-    - +.mtyun.com
-    - +.neixin.cn
-    - +.sankuai.com
-    - +.100.me
     - +.ddcorp.net
     - +.ddfresh.net
     - +.ddimg.mobi
@@ -17,4 +9,12 @@ payload:
     - +.ddmc.mobi
     - +.dduser.mobi
     - +.ddxq.mobi
+    - +.dianping.com
+    - +.dpfile.com
     - +.imaicai.mobi
+    - +.maoyan.com
+    - +.meituan.com
+    - +.meituan.net
+    - +.mtyun.com
+    - +.neixin.cn
+    - +.sankuai.com
