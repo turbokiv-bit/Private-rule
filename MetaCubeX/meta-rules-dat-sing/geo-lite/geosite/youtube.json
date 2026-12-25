@@ -2,17 +2,17 @@
   "version": 2,
   "rules": [
     {
+      "domain": "yt3.googleusercontent.com",
       "domain_suffix": [
+        "ads.youtube.com",
         "ggpht.cn",
         "ggpht.com",
         "googlevideo.com",
-        "gvt1.com",
-        "gvt2.com",
-        "video.google.com",
         "wide-youtube.l.google.com",
         "withyoutube.com",
         "youtu.be",
         "youtube",
+        "youtube-3rd-party.com",
         "youtube-nocookie.com",
         "youtube-ui.l.google.com",
         "youtube.ae",
@@ -182,8 +182,7 @@
         "youtubemobilesupport.com",
         "yt.be",
         "ytimg.com"
-      ],
-      "domain_keyword": "youtube"
+      ]
     }
   ]
 }
