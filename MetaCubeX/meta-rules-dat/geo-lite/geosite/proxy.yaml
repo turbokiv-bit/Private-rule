@@ -4797,11 +4797,16 @@ payload:
     - +.youtube.co.id
     - +.youtube.co.il
     - +.youtube.co.in
+    - +.youtube.co.it
     - +.youtube.co.jp
     - +.youtube.co.ke
     - +.youtube.co.kr
     - +.youtube.co.ma
+    - +.youtube.co.me
+    - +.youtube.co.ni
+    - +.youtube.co.nl
     - +.youtube.co.nz
+    - +.youtube.co.rs
     - +.youtube.co.th
     - +.youtube.co.tz
     - +.youtube.co.ug
@@ -4819,6 +4824,7 @@ payload:
     - +.youtube.com.br
     - +.youtube.com.by
     - +.youtube.com.co
+    - +.youtube.com.cy
     - +.youtube.com.do
     - +.youtube.com.ec
     - +.youtube.com.ee
@@ -4832,6 +4838,7 @@ payload:
     - +.youtube.com.hr
     - +.youtube.com.jm
     - +.youtube.com.jo
+    - +.youtube.com.kh
     - +.youtube.com.kw
     - +.youtube.com.lb
     - +.youtube.com.lv
@@ -4864,6 +4871,7 @@ payload:
     - +.youtube.cz
     - +.youtube.de
     - +.youtube.dk
+    - +.youtube.ec
     - +.youtube.ee
     - +.youtube.es
     - +.youtube.fi
@@ -4872,8 +4880,10 @@ payload:
     - +.youtube.gr
     - +.youtube.gt
     - +.youtube.hk
+    - +.youtube.hn
     - +.youtube.hr
     - +.youtube.hu
+    - +.youtube.id
     - +.youtube.ie
     - +.youtube.in
     - +.youtube.iq
@@ -4884,6 +4894,7 @@ payload:
     - +.youtube.kr
     - +.youtube.kz
     - +.youtube.la
+    - +.youtube.li
     - +.youtube.lk
     - +.youtube.lt
     - +.youtube.lu
@@ -4925,6 +4936,7 @@ payload:
     - +.youtube.ug
     - +.youtube.uy
     - +.youtube.vn
+    - +.youtubebrandcast.com
     - +.youtubeeducation.com
     - +.youtubefanfest.com
     - +.youtubegaming.com
@@ -4936,6 +4948,8 @@ payload:
     - +.youtubego.in
     - +.youtubekids.com
     - +.youtubemobilesupport.com
+    - +.youtubemusic.com
+    - +.youtubetv.com
     - +.youversion.com
     - +.youversionapi.com
     - +.youwin.com
@@ -5037,23 +5051,3 @@ payload:
     - google-ohttp-relay-safebrowsing.fastly-edge.com
     - mtalk.google.com
     - production-copilot-host-westus.webpubsub.azure.com
-    - productionresultssa0.blob.core.windows.net
-    - productionresultssa1.blob.core.windows.net
-    - productionresultssa10.blob.core.windows.net
-    - productionresultssa11.blob.core.windows.net
-    - productionresultssa12.blob.core.windows.net
-    - productionresultssa13.blob.core.windows.net
-    - productionresultssa14.blob.core.windows.net
-    - productionresultssa15.blob.core.windows.net
-    - productionresultssa16.blob.core.windows.net
-    - productionresultssa17.blob.core.windows.net
-    - productionresultssa18.blob.core.windows.net
-    - productionresultssa19.blob.core.windows.net
-    - productionresultssa2.blob.core.windows.net
-    - productionresultssa3.blob.core.windows.net
-    - productionresultssa4.blob.core.windows.net
-    - productionresultssa5.blob.core.windows.net
-    - productionresultssa6.blob.core.windows.net
-    - productionresultssa7.blob.core.windows.net
-    - productionresultssa8.blob.core.windows.net
-    - productionresultssa9.blob.core.windows.net

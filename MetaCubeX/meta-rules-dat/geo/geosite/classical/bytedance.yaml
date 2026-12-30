@@ -222,7 +222,9 @@ payload:
     - DOMAIN-SUFFIX,cache666.com
     - DOMAIN-SUFFIX,capcut.cn
     - DOMAIN-SUFFIX,capcut.com
+    - DOMAIN-SUFFIX,capcutapi.com
     - DOMAIN-SUFFIX,capcutcdn-us.com
+    - DOMAIN-SUFFIX,capcutstatic.com
     - DOMAIN-SUFFIX,cdnbuild.com
     - DOMAIN-SUFFIX,cdnbuild.net
     - DOMAIN-SUFFIX,cdndns1.com

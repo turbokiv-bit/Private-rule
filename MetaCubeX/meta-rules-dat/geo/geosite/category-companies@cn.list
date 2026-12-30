@@ -462,6 +462,7 @@ DOMAIN-SUFFIX,dc1.ksn.kaspersky-labs.com
 DOMAIN-SUFFIX,dd-cdn.origin-apple.com.akadns.net
 DOMAIN-SUFFIX,dejavu.apple.com
 DOMAIN-SUFFIX,developer.microsoft.com
+DOMAIN-SUFFIX,device-config.pcms.apple.com
 DOMAIN-SUFFIX,devimages-cdn.apple.com
 DOMAIN-SUFFIX,devstreaming-cdn.apple.com
 DOMAIN-SUFFIX,dg-meta.video.google.com

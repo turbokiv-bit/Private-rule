@@ -712,3 +712,4 @@ payload:
     - DOMAIN,vsmarketplacebadge.apphb.com
     - DOMAIN,vz.download.prss.microsoft.com
     - DOMAIN,windbg.download.prss.microsoft.com
+    - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$

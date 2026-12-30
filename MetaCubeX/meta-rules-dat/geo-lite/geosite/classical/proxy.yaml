@@ -4797,11 +4797,16 @@ payload:
     - DOMAIN-SUFFIX,youtube.co.id
     - DOMAIN-SUFFIX,youtube.co.il
     - DOMAIN-SUFFIX,youtube.co.in
+    - DOMAIN-SUFFIX,youtube.co.it
     - DOMAIN-SUFFIX,youtube.co.jp
     - DOMAIN-SUFFIX,youtube.co.ke
     - DOMAIN-SUFFIX,youtube.co.kr
     - DOMAIN-SUFFIX,youtube.co.ma
+    - DOMAIN-SUFFIX,youtube.co.me
+    - DOMAIN-SUFFIX,youtube.co.ni
+    - DOMAIN-SUFFIX,youtube.co.nl
     - DOMAIN-SUFFIX,youtube.co.nz
+    - DOMAIN-SUFFIX,youtube.co.rs
     - DOMAIN-SUFFIX,youtube.co.th
     - DOMAIN-SUFFIX,youtube.co.tz
     - DOMAIN-SUFFIX,youtube.co.ug
@@ -4819,6 +4824,7 @@ payload:
     - DOMAIN-SUFFIX,youtube.com.br
     - DOMAIN-SUFFIX,youtube.com.by
     - DOMAIN-SUFFIX,youtube.com.co
+    - DOMAIN-SUFFIX,youtube.com.cy
     - DOMAIN-SUFFIX,youtube.com.do
     - DOMAIN-SUFFIX,youtube.com.ec
     - DOMAIN-SUFFIX,youtube.com.ee
@@ -4832,6 +4838,7 @@ payload:
     - DOMAIN-SUFFIX,youtube.com.hr
     - DOMAIN-SUFFIX,youtube.com.jm
     - DOMAIN-SUFFIX,youtube.com.jo
+    - DOMAIN-SUFFIX,youtube.com.kh
     - DOMAIN-SUFFIX,youtube.com.kw
     - DOMAIN-SUFFIX,youtube.com.lb
     - DOMAIN-SUFFIX,youtube.com.lv
@@ -4864,6 +4871,7 @@ payload:
     - DOMAIN-SUFFIX,youtube.cz
     - DOMAIN-SUFFIX,youtube.de
     - DOMAIN-SUFFIX,youtube.dk
+    - DOMAIN-SUFFIX,youtube.ec
     - DOMAIN-SUFFIX,youtube.ee
     - DOMAIN-SUFFIX,youtube.es
     - DOMAIN-SUFFIX,youtube.fi
@@ -4872,8 +4880,10 @@ payload:
     - DOMAIN-SUFFIX,youtube.gr
     - DOMAIN-SUFFIX,youtube.gt
     - DOMAIN-SUFFIX,youtube.hk
+    - DOMAIN-SUFFIX,youtube.hn
     - DOMAIN-SUFFIX,youtube.hr
     - DOMAIN-SUFFIX,youtube.hu
+    - DOMAIN-SUFFIX,youtube.id
     - DOMAIN-SUFFIX,youtube.ie
     - DOMAIN-SUFFIX,youtube.in
     - DOMAIN-SUFFIX,youtube.iq
@@ -4884,6 +4894,7 @@ payload:
     - DOMAIN-SUFFIX,youtube.kr
     - DOMAIN-SUFFIX,youtube.kz
     - DOMAIN-SUFFIX,youtube.la
+    - DOMAIN-SUFFIX,youtube.li
     - DOMAIN-SUFFIX,youtube.lk
     - DOMAIN-SUFFIX,youtube.lt
     - DOMAIN-SUFFIX,youtube.lu
@@ -4925,6 +4936,7 @@ payload:
     - DOMAIN-SUFFIX,youtube.ug
     - DOMAIN-SUFFIX,youtube.uy
     - DOMAIN-SUFFIX,youtube.vn
+    - DOMAIN-SUFFIX,youtubebrandcast.com
     - DOMAIN-SUFFIX,youtubeeducation.com
     - DOMAIN-SUFFIX,youtubefanfest.com
     - DOMAIN-SUFFIX,youtubegaming.com
@@ -4936,6 +4948,8 @@ payload:
     - DOMAIN-SUFFIX,youtubego.in
     - DOMAIN-SUFFIX,youtubekids.com
     - DOMAIN-SUFFIX,youtubemobilesupport.com
+    - DOMAIN-SUFFIX,youtubemusic.com
+    - DOMAIN-SUFFIX,youtubetv.com
     - DOMAIN-SUFFIX,youversion.com
     - DOMAIN-SUFFIX,youversionapi.com
     - DOMAIN-SUFFIX,youwin.com
@@ -5037,27 +5051,8 @@ payload:
     - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
     - DOMAIN,mtalk.google.com
     - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
-    - DOMAIN,productionresultssa0.blob.core.windows.net
-    - DOMAIN,productionresultssa1.blob.core.windows.net
-    - DOMAIN,productionresultssa10.blob.core.windows.net
-    - DOMAIN,productionresultssa11.blob.core.windows.net
-    - DOMAIN,productionresultssa12.blob.core.windows.net
-    - DOMAIN,productionresultssa13.blob.core.windows.net
-    - DOMAIN,productionresultssa14.blob.core.windows.net
-    - DOMAIN,productionresultssa15.blob.core.windows.net
-    - DOMAIN,productionresultssa16.blob.core.windows.net
-    - DOMAIN,productionresultssa17.blob.core.windows.net
-    - DOMAIN,productionresultssa18.blob.core.windows.net
-    - DOMAIN,productionresultssa19.blob.core.windows.net
-    - DOMAIN,productionresultssa2.blob.core.windows.net
-    - DOMAIN,productionresultssa3.blob.core.windows.net
-    - DOMAIN,productionresultssa4.blob.core.windows.net
-    - DOMAIN,productionresultssa5.blob.core.windows.net
-    - DOMAIN,productionresultssa6.blob.core.windows.net
-    - DOMAIN,productionresultssa7.blob.core.windows.net
-    - DOMAIN,productionresultssa8.blob.core.windows.net
-    - DOMAIN,productionresultssa9.blob.core.windows.net
     - DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
     - DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
     - DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
     - DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
+    - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
