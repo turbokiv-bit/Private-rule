@@ -54,7 +54,10 @@ payload:
     - +.activision.com
     - +.activisionblizzard.com
     - +.activisionblizzardmedia.com
+    - +.ads-api.tiktok.com
     - +.ads-pixiv.net
+    - +.ads-sg.tiktok.com
+    - +.ads.tiktok.com
     - +.ads.youtube.com
     - +.adventuresbydisney.com
     - +.adx.promo
@@ -83,6 +86,7 @@ payload:
     - +.ameblo.jp
     - +.amediateka.ru
     - +.amiibo.com
+    - +.analytics-sg.tiktok.com
     - +.analytics.tiktok.com
     - +.angelbeats.jp
     - +.anigema.jp
@@ -1415,6 +1419,7 @@ payload:
     - +.stargazer-games.com
     - +.starott.com
     - +.starplus.com
+    - +.starrails.com
     - +.start.ru
     - +.starwars.com
     - +.starwarsbattlefront.com
@@ -1456,6 +1461,8 @@ payload:
     - +.stellasora.jp
     - +.streamingdisney.net
     - +.subscene.com
+    - +.suno.ai
+    - +.suno.com
     - +.supercell.com
     - +.supercell.net
     - +.supercellcreators.com
@@ -1955,6 +1962,7 @@ payload:
     - d1g1f25tn8m2e6.cloudfront.net
     - d1k2us671qcoau.cloudfront.net
     - d1m7jfoe9zdc1j.cloudfront.net
+    - d1mgq2hv32qvw2.cloudfront.net
     - d1mhjrowxxagfy.cloudfront.net
     - d1ndex63qxojbr.cloudfront.net
     - d1nu566dreq9vj.cloudfront.net

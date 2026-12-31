@@ -1,4 +1,5 @@
 payload:
+    - +.azurecr.cn
     - +.cdn.jetbrains.com
     - +.jetbrains.com.cn
     - +.microsoftreactor.cn

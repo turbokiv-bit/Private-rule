@@ -10,9 +10,12 @@ payload:
     - +.admob-cn.com
     - +.admob.com
     - +.ads-api.duolingo.com
+    - +.ads-api.tiktok.com
     - +.ads-pixiv.net
+    - +.ads-sg.tiktok.com
     - +.ads-twitter.com
     - +.ads.sber.ru
+    - +.ads.tiktok.com
     - +.ads.viqeo.tv
     - +.ads.yahoo.com
     - +.ads.yandex.ru
@@ -41,7 +44,6 @@ payload:
     - +.analytics-alv.google.com
     - +.analytics.cloud.unity3d.com
     - +.analytics.facebook.com
-    - +.analytics.tiktok.com
     - +.analytics.vk.com
     - +.analytics.vpc.duolingo.com
     - +.api-adservices.apple.com
@@ -173,6 +175,7 @@ payload:
     - adblogger.vk.ru
     - adeventtracker.spotify.com
     - adfstat.yandex.ru
+    - ads-api.twitter.com
     - ads-gate.wildberries.ru
     - ads-img.mozilla.org
     - ads-integration.rustore.ru

@@ -36,7 +36,6 @@ payload:
     - DOMAIN-SUFFIX,dmhy.best
     - DOMAIN-SUFFIX,dmhy.org
     - DOMAIN-SUFFIX,eastgame.org
-    - DOMAIN-SUFFIX,edgev.duckdns.org
     - DOMAIN-SUFFIX,et8.org
     - DOMAIN-SUFFIX,evan.im
     - DOMAIN-SUFFIX,exodus.desync.com
@@ -67,6 +66,7 @@ payload:
     - DOMAIN-SUFFIX,hhan.club
     - DOMAIN-SUFFIX,hhanclub.net
     - DOMAIN-SUFFIX,hhanclub.top
+    - DOMAIN-SUFFIX,hidden.torrentonline.cc
     - DOMAIN-SUFFIX,hitpt.com
     - DOMAIN-SUFFIX,ht.therarbg.to
     - DOMAIN-SUFFIX,hudbt.hust.edu.cn
@@ -163,6 +163,7 @@ payload:
     - DOMAIN-SUFFIX,torrentsmd.com
     - DOMAIN-SUFFIX,totheglory.im
     - DOMAIN-SUFFIX,tr.abiir.top
+    - DOMAIN-SUFFIX,tr.abir.ga
     - DOMAIN-SUFFIX,tr.btube3.com
     - DOMAIN-SUFFIX,tr.nyacat.pw
     - DOMAIN-SUFFIX,tr3.ysagin.top
@@ -170,6 +171,7 @@ payload:
     - DOMAIN-SUFFIX,track3r.site
     - DOMAIN-SUFFIX,tracker-udp.gbitt.info
     - DOMAIN-SUFFIX,tracker.23794.top
+    - DOMAIN-SUFFIX,tracker.2550505.my
     - DOMAIN-SUFFIX,tracker.7471.top
     - DOMAIN-SUFFIX,tracker.aburaya.live
     - DOMAIN-SUFFIX,tracker.augrains.com

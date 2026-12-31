@@ -1,4 +1,7 @@
 payload:
+    - DOMAIN-SUFFIX,ads-api.tiktok.com
+    - DOMAIN-SUFFIX,ads-sg.tiktok.com
+    - DOMAIN-SUFFIX,ads.tiktok.com
     - DOMAIN-SUFFIX,alibabacloud.co.in
     - DOMAIN-SUFFIX,alibabacloud.com.au
     - DOMAIN-SUFFIX,alibabacloud.com.hk
@@ -8,6 +11,7 @@ payload:
     - DOMAIN-SUFFIX,alibabacloud.com
     - DOMAIN-SUFFIX,alibabacloudsso.com
     - DOMAIN-SUFFIX,alicloud.com
+    - DOMAIN-SUFFIX,analytics-sg.tiktok.com
     - DOMAIN-SUFFIX,analytics.tiktok.com
     - DOMAIN-SUFFIX,bytedapm.com
     - DOMAIN-SUFFIX,cici.com

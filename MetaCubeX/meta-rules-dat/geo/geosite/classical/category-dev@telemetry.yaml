@@ -12,4 +12,6 @@ payload:
     - DOMAIN,firebaselogging-pa.googleapis.com
     - DOMAIN,firebaselogging.googleapis.com
     - DOMAIN,rt.services.visualstudio.com
+    - DOMAIN,stats.wordpress.com
+    - DOMAIN,stats.wp.com
     - DOMAIN,update.crashlytics.com

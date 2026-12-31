@@ -34,6 +34,7 @@ payload:
     - DOMAIN-SUFFIX,askubuntu.com
     - DOMAIN-SUFFIX,atom.io
     - DOMAIN-SUFFIX,atscaleconference.com
+    - DOMAIN-SUFFIX,azurecr.cn
     - DOMAIN-SUFFIX,azurecr.io
     - DOMAIN-SUFFIX,badgen.net
     - DOMAIN-SUFFIX,bintray.com
@@ -706,6 +707,8 @@ payload:
     - DOMAIN,psg-int-eastus.cloudapp.net
     - DOMAIN,rink.hockeyapp.net
     - DOMAIN,rt.services.visualstudio.com
+    - DOMAIN,stats.wordpress.com
+    - DOMAIN,stats.wp.com
     - DOMAIN,sundry-star-net-geo.trafficmanager.net
     - DOMAIN,update.crashlytics.com
     - DOMAIN,vscode-sync-insiders.trafficmanager.net
