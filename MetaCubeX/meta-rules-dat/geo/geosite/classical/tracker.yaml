@@ -7,7 +7,6 @@ payload:
     - DOMAIN-SUFFIX,52pt.site
     - DOMAIN-SUFFIX,admin.52ywp.com
     - DOMAIN-SUFFIX,animebytes.tv
-    - DOMAIN-SUFFIX,announce.augrains.com
     - DOMAIN-SUFFIX,archive.torrentonline.cc
     - DOMAIN-SUFFIX,audiences.me
     - DOMAIN-SUFFIX,avistaz.to
@@ -36,6 +35,7 @@ payload:
     - DOMAIN-SUFFIX,dmhy.best
     - DOMAIN-SUFFIX,dmhy.org
     - DOMAIN-SUFFIX,eastgame.org
+    - DOMAIN-SUFFIX,edgev.duckdns.org
     - DOMAIN-SUFFIX,et8.org
     - DOMAIN-SUFFIX,evan.im
     - DOMAIN-SUFFIX,exodus.desync.com
@@ -174,7 +174,6 @@ payload:
     - DOMAIN-SUFFIX,tracker.2550505.my
     - DOMAIN-SUFFIX,tracker.7471.top
     - DOMAIN-SUFFIX,tracker.aburaya.live
-    - DOMAIN-SUFFIX,tracker.augrains.com
     - DOMAIN-SUFFIX,tracker.bittor.pw
     - DOMAIN-SUFFIX,tracker.bluefrog.pw
     - DOMAIN-SUFFIX,tracker.bunk.im
@@ -188,12 +187,12 @@ payload:
     - DOMAIN-SUFFIX,tracker.evergarden.uk
     - DOMAIN-SUFFIX,tracker.fastpeer.top
     - DOMAIN-SUFFIX,tracker.filemail.com
-    - DOMAIN-SUFFIX,tracker.fnix.net
     - DOMAIN-SUFFIX,tracker.foreverpirates.co
     - DOMAIN-SUFFIX,tracker.gcrenwp.top
     - DOMAIN-SUFFIX,tracker.gmi.gd
     - DOMAIN-SUFFIX,tracker.ilibr.org
     - DOMAIN-SUFFIX,tracker.internetwarriors.net
+    - DOMAIN-SUFFIX,tracker.iperson.xyz
     - DOMAIN-SUFFIX,tracker.ixuexi.click
     - DOMAIN-SUFFIX,tracker.jdx3.org
     - DOMAIN-SUFFIX,tracker.kagami.blog

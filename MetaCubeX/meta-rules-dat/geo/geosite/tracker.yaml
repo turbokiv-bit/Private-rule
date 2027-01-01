@@ -7,7 +7,6 @@ payload:
     - +.52pt.site
     - +.admin.52ywp.com
     - +.animebytes.tv
-    - +.announce.augrains.com
     - +.archive.torrentonline.cc
     - +.audiences.me
     - +.avistaz.to
@@ -36,6 +35,7 @@ payload:
     - +.dmhy.best
     - +.dmhy.org
     - +.eastgame.org
+    - +.edgev.duckdns.org
     - +.et8.org
     - +.evan.im
     - +.exodus.desync.com
@@ -174,7 +174,6 @@ payload:
     - +.tracker.2550505.my
     - +.tracker.7471.top
     - +.tracker.aburaya.live
-    - +.tracker.augrains.com
     - +.tracker.bittor.pw
     - +.tracker.bluefrog.pw
     - +.tracker.bunk.im
@@ -188,12 +187,12 @@ payload:
     - +.tracker.evergarden.uk
     - +.tracker.fastpeer.top
     - +.tracker.filemail.com
-    - +.tracker.fnix.net
     - +.tracker.foreverpirates.co
     - +.tracker.gcrenwp.top
     - +.tracker.gmi.gd
     - +.tracker.ilibr.org
     - +.tracker.internetwarriors.net
+    - +.tracker.iperson.xyz
     - +.tracker.ixuexi.click
     - +.tracker.jdx3.org
     - +.tracker.kagami.blog

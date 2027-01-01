@@ -15,6 +15,7 @@ payload:
     - DOMAIN-SUFFIX,ads.yandex
     - DOMAIN-SUFFIX,ads.youtube.com
     - DOMAIN-SUFFIX,adsadvisor.io
+    - DOMAIN-SUFFIX,adsbygoogle.com
     - DOMAIN-SUFFIX,adsense.com
     - DOMAIN-SUFFIX,adsensecustomsearchads.com
     - DOMAIN-SUFFIX,adsenseformobileapps.com
