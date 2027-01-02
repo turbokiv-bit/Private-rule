@@ -9,3 +9,4 @@ IP-CIDR6,2a01:aea0:dd3::/48
 IP-CIDR6,2a01:aea0:dd4::/47
 IP-CIDR6,2a01:aea0:df3::/48
 IP-CIDR6,2a01:aea0:df4::/47
+IP-CIDR6,2a01:aea0:1000::/36
